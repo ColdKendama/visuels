@@ -8,6 +8,8 @@ n'y mettre que des visuels déjà diffusés.
   (sélection des visuels à revoir ; voir la section FloorBox)
 - Équilibre : `equilibre/` → https://coldkendama.github.io/visuels/equilibre/
   (lecture seule, sans sélection ; voir la section Équilibre plus bas)
+- RECESS : `recess/` → https://coldkendama.github.io/visuels/recess/
+  (deux onglets, Annonces live et Sessions, sans chiffres ; voir la section RECESS)
 
 Les deux galeries partagent la même mécanique depuis le 2026-11-09 :
 sélecteur de dates à la Google Analytics, filtres en menus déroulants,
@@ -345,3 +347,55 @@ modifie rien dans le dépôt.
    vidéo garde son affiche et le lien d'aperçu Meta.
 
 3. `git add -A && git commit -m "Équilibre : mise à jour du AAAA-MM-JJ" && git push`
+
+## RECESS
+
+Compte Meta `act_4112766252339496`, connexion Markifact `63ab1d5f-…`. Page
+demandée par Chrysto le 2026-12-11 pour que l'équipe de RECESS suive ce qui
+diffuse : **les visuels et leurs textes, aucun chiffre**, donc ni clé ni
+`donnees.bin`. Le lien se transmet tel quel.
+
+Deux onglets :
+
+- **Annonces live** : tout ce qui diffuse hors de la campagne Sessions, en
+  quatre sections (Nouveaux clients, Clients et cadeaux, Angles en test,
+  Publications boostées par RECESS). Les notes de section sont dans
+  `NOTES` de `recess/index.html` : à ajuster quand un test finit.
+- **Sessions** : la campagne des séances du jour, par jour de la semaine
+  (le jour vient du nom de l'ensemble) ; le jour courant est marqué.
+
+Une carte par visuel et par texte dans une section (les copies se
+réunissent). Filtre de langue FR / EN tiré du nom de l'annonce.
+
+« En ligne » = annonce active dont l'ensemble n'est pas terminé. Le compte
+garde une centaine de boosts de RECESS au statut actif alors que leur
+ensemble est fini : ils sont écartés. Un boost sans date de fin ne compte
+que s'il a diffusé dans les 3 derniers jours.
+
+Vidéos : Meta copie chaque vidéo côté Page, et la connexion n'a pas de jeton
+de Page pour RECESS (`source` refusé, erreur #10). La page joue donc
+l'original de la médiathèque, retrouvé par son nom
+(`recess_sessions_<séance>_4x5`, sinon le concept du nom de l'annonce ; les
+exceptions sont dans `ALIAS` du script). Une vidéo sans original montre son
+image seule (c'est le cas des vidéos boostées par RECESS).
+
+### Mise à jour
+
+Quatre tirages Markifact dans `~/.cache/visuels/recess/` (les gros résultats
+reviennent en `file_id` : `get_file_url`, puis `curl`) :
+
+1. `meta_ads_list_ads`, `ad_effective_status` ACTIVE, IN_PROCESS,
+   PENDING_REVIEW, WITH_ISSUES, `response_format: raw`, `limit: 1000`
+   → `ads.json`
+2. `meta_ads_list_media`, `media_type: ALL`, `limit: 500` → `medias.json`
+3. `meta_ads_get_graph_data`, `path:
+   "act_4112766252339496/insights?level=ad&date_preset=last_3d&fields=ad_id,impressions&limit=500"`
+   → `livraison.json`
+4. `python3 -I outils/construire_recess.py --date AAAA-MM-JJ`. S'il manque
+   une vidéo, une image ou la vignette d'un boost, il sort en code 2 avec la
+   liste des chemins à passer à `meta_ads_get_graph_data` (`paths`, sans
+   `page_id`) ; enregistrer le résultat en `complements-AAAA-MM-JJ.json` et
+   relancer. Une vidéo déjà dans `recess/videos/` n'est pas redemandée.
+
+Le script retire les images et vidéos qu'aucune carte ne montre plus.
+

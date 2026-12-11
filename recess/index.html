@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RECESS : visuels en ligne</title>
+<link rel="icon" href="logo.png">
+<style>
+  :root {
+    --midnight: #171f27; --panneau: #1f2a34; --bord: #2c3a47; --pearl: #f0ede8;
+    --air: #b6c2d3; --sunrise: #ffbd59; --bleu: #284655;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--midnight); color: var(--pearl);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 15px; line-height: 1.5; -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--sunrise); }
+  header.haut { max-width: 1280px; margin: 0 auto; padding: 36px 24px 8px; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  header.haut img { height: 30px; display: block; }
+  header.haut h1 { font-size: 13px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; color: var(--air); margin: 14px 0 0; }
+  .maj { color: var(--air); font-size: 13px; }
+
+  .barre { position: sticky; top: 0; z-index: 5; background: rgba(23, 31, 39, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--bord); }
+  .barre .dedans { max-width: 1280px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .onglets { display: flex; gap: 4px; }
+  .onglets button {
+    appearance: none; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--air);
+    font: inherit; font-size: 15px; font-weight: 600; padding: 16px 14px 14px; cursor: pointer;
+  }
+  .onglets button:hover { color: var(--pearl); }
+  .onglets button[aria-selected="true"] { color: var(--pearl); border-bottom-color: var(--sunrise); }
+  .onglets .nb { font-weight: 500; color: var(--air); margin-left: 6px; font-size: 13px; }
+  .langues { display: flex; gap: 6px; padding: 10px 0; }
+  .langues button {
+    appearance: none; border: 1px solid var(--bord); background: none; color: var(--air); font: inherit; font-size: 13px;
+    padding: 5px 12px; border-radius: 999px; cursor: pointer;
+  }
+  .langues button[aria-pressed="true"] { background: var(--pearl); border-color: var(--pearl); color: var(--midnight); font-weight: 600; }
+
+  main { max-width: 1280px; margin: 0 auto; padding: 8px 24px 80px; }
+  .intro { color: var(--air); max-width: 70ch; margin: 22px 0 0; }
+  section.groupe { margin-top: 40px; }
+  section.groupe > h2 { font-size: 20px; font-weight: 600; margin: 0 0 4px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  section.groupe > h2 .nb { font-size: 13px; font-weight: 500; color: var(--air); }
+  section.groupe > h2 .auj { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; background: var(--sunrise); color: var(--midnight); padding: 2px 8px; border-radius: 999px; }
+  section.groupe > p { color: var(--air); margin: 0 0 18px; font-size: 14px; max-width: 70ch; }
+  .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+
+  article.carte { background: var(--panneau); border: 1px solid var(--bord); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+  .visuel { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #0f151b; cursor: zoom-in; aspect-ratio: 4 / 5; }
+  .visuel img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .visuel .etiquettes { position: absolute; left: 10px; top: 10px; display: flex; gap: 6px; }
+  .pastille { font-size: 11px; font-weight: 700; letter-spacing: .04em; padding: 3px 8px; border-radius: 999px; background: rgba(23, 31, 39, .82); color: var(--pearl); }
+  .pastille.revision { background: var(--sunrise); color: var(--midnight); }
+  .visuel .lecture { position: absolute; right: 10px; bottom: 10px; display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; padding: 5px 10px 5px 8px; border-radius: 999px; background: rgba(23, 31, 39, .82); color: var(--pearl); }
+  .visuel .lecture::before { content: ""; border-style: solid; border-width: 5px 0 5px 8px; border-color: transparent transparent transparent var(--sunrise); }
+  .corps { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .corps h3 { margin: 0; font-size: 15px; font-weight: 600; }
+  .corps .texte { margin: 0; white-space: pre-line; color: var(--pearl); font-size: 14px; }
+  .corps .texte.replie { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+  .corps .suite { align-self: flex-start; appearance: none; background: none; border: 0; padding: 0; color: var(--sunrise); font: inherit; font-size: 13px; cursor: pointer; }
+  .corps .desc { margin: 0; color: var(--air); font-size: 13px; }
+  .pied { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--bord); display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 12.5px; color: var(--air); }
+  .pied a { text-decoration: none; font-weight: 600; white-space: nowrap; }
+  .pied a:hover { text-decoration: underline; }
+  .vide { color: var(--air); padding: 40px 0; }
+
+  dialog { border: 0; padding: 0; background: transparent; max-width: min(92vw, 560px); max-height: 94vh; }
+  dialog::backdrop { background: rgba(10, 14, 18, .88); }
+  dialog img, dialog video { display: block; max-width: 100%; max-height: 88vh; border-radius: 10px; margin: 0 auto; background: #000; }
+  dialog form { text-align: right; margin-bottom: 8px; }
+  dialog form button { appearance: none; border: 1px solid var(--bord); background: var(--panneau); color: var(--pearl); font: inherit; font-size: 13px; padding: 6px 14px; border-radius: 999px; cursor: pointer; }
+  footer { max-width: 1280px; margin: 0 auto; padding: 0 24px 48px; color: var(--air); font-size: 12.5px; }
+  @media (max-width: 560px) {
+    header.haut { padding-top: 24px; }
+    .grille { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .corps { padding: 10px 12px 12px; }
+    .onglets button { padding: 14px 10px 12px; }
+  }
+  @media (max-width: 380px) { .grille { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="haut">
+  <div>
+    <img src="logo.png" alt="RECESS">
+    <h1>Visuels en ligne</h1>
+  </div>
+  <div class="maj" id="maj"></div>
+</header>
+
+<div class="barre">
+  <div class="dedans">
+    <div class="onglets" role="tablist">
+      <button role="tab" id="t-live" data-onglet="live" aria-selected="true">Annonces live<span class="nb"></span></button>
+      <button role="tab" id="t-sessions" data-onglet="sessions" aria-selected="false">Sessions<span class="nb"></span></button>
+    </div>
+    <div class="langues" aria-label="Langue">
+      <button data-langue="" aria-pressed="true">Toutes</button>
+      <button data-langue="FR" aria-pressed="false">FR</button>
+      <button data-langue="EN" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</div>
+
+<main>
+  <p class="intro" id="intro"></p>
+  <div id="contenu"></div>
+</main>
+
+<dialog id="grand">
+  <form method="dialog"><button>Fermer</button></form>
+  <div id="grand-media"></div>
+</dialog>
+
+<footer>Page préparée par Cardigan. Elle montre ce qui diffuse sur Facebook et Instagram, sans chiffres de performance.</footer>
+
+<script>
+const INTRO = {
+  live: "Toutes les annonces qui diffusent en ce moment sur Facebook et Instagram, avec leur texte. Cliquez sur un visuel pour l'agrandir ou lire la vidéo.",
+  sessions: "Les annonces qui présentent les séances du jour aux clients et aux visiteurs récents. Chaque annonce ne diffuse que le jour de sa séance.",
+};
+const NOTES = {
+  "Nouveaux clients": "Montrées aux gens de Montréal qui ne sont pas encore venus chez RECESS.",
+  "Clients et cadeaux": "Montrées aux clients actuels et passés : forfaits et cartes-cadeaux.",
+  "Angles en test": "Quatre façons de présenter RECESS, testées jusqu'au 24 décembre avec la même offre.",
+  "Publications boostées par RECESS": "Les publications Instagram que l'équipe de RECESS a boostées et qui diffusent encore.",
+};
+const MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juill.", "août", "sept.", "oct.", "nov.", "déc."];
+const JOURS_JS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"];
+const etat = { onglet: location.hash === "#sessions" ? "sessions" : "live", langue: "", donnees: null };
+
+function dateCourte(iso, avecAnnee) {
+  const [a, m, j] = iso.split("-").map(Number);
+  return (j === 1 ? "1er" : j) + " " + MOIS[m - 1] + (avecAnnee ? " " + a : "");
+}
+function el(nom, classe, texte) {
+  const e = document.createElement(nom);
+  if (classe) e.className = classe;
+  if (texte !== undefined) e.textContent = texte;
+  return e;
+}
+function duree(s) { return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+
+function ouvrir(a) {
+  const boite = document.getElementById("grand-media");
+  boite.replaceChildren();
+  if (a.video) {
+    const v = el("video");
+    v.src = a.video; v.poster = a.image; v.controls = true; v.autoplay = true; v.loop = true; v.playsInline = true;
+    boite.append(v);
+  } else {
+    const i = el("img"); i.src = a.image; i.alt = a.titre || "Visuel"; boite.append(i);
+  }
+  document.getElementById("grand").showModal();
+}
+document.getElementById("grand").addEventListener("close", () => document.getElementById("grand-media").replaceChildren());
+document.getElementById("grand").addEventListener("click", e => { if (e.target.id === "grand") e.target.close(); });
+
+function carte(a) {
+  const c = el("article", "carte");
+  const b = el("button", "visuel");
+  b.type = "button";
+  b.setAttribute("aria-label", a.video ? "Lire la vidéo" : "Agrandir le visuel");
+  const img = el("img"); img.src = a.mini; img.alt = a.titre || "Visuel"; img.loading = "lazy";
+  b.append(img);
+  const et = el("div", "etiquettes");
+  if (a.langue) et.append(el("span", "pastille", a.langue));
+  if (a.revision) et.append(el("span", "pastille revision", "En révision"));
+  b.append(et);
+  if (a.format === "Vidéo") b.append(el("span", "lecture", a.video ? duree(a.duree) : "Vidéo"));
+  b.addEventListener("click", () => ouvrir(a));
+  c.append(b);
+
+  const corps = el("div", "corps");
+  if (a.titre && !/^(recess montreal|instagram\.com)$/i.test(a.titre)) corps.append(el("h3", "", a.titre));
+  if (a.texte) {
+    const t = el("p", "texte", a.texte);
+    corps.append(t);
+    if (a.texte.length > 260) {
+      t.classList.add("replie");
+      const s = el("button", "suite", "Lire la suite");
+      s.type = "button";
+      s.addEventListener("click", () => { const r = t.classList.toggle("replie"); s.textContent = r ? "Lire la suite" : "Réduire"; });
+      corps.append(s);
+    }
+  }
+  if (a.description && etat.onglet === "live") corps.append(el("p", "desc", a.description));
+  const pied = el("div", "pied");
+  pied.append(el("span", "", "En ligne depuis le " + dateCourte(a.depuis)));
+  const lien = a.instagram || a.lien;
+  if (lien) {
+    const l = el("a", "", a.instagram ? "Voir sur Instagram" : "Voir l'annonce");
+    l.href = lien; l.target = "_blank"; l.rel = "noopener";
+    pied.append(l);
+  }
+  corps.append(pied);
+  c.append(corps);
+  return c;
+}
+
+function afficher() {
+  const d = etat.donnees, contenu = document.getElementById("contenu");
+  contenu.replaceChildren();
+  document.getElementById("intro").textContent = INTRO[etat.onglet];
+  document.querySelectorAll(".onglets button").forEach(b => b.setAttribute("aria-selected", b.dataset.onglet === etat.onglet));
+  document.querySelectorAll(".langues button").forEach(b => b.setAttribute("aria-pressed", b.dataset.langue === etat.langue));
+  const liste = d.annonces.filter(a => a.onglet === etat.onglet && (!etat.langue || !a.langue || a.langue === etat.langue));
+  const ordre = etat.onglet === "live" ? d.sections : d.jours;
+  const aujourdhui = JOURS_JS[new Date().getDay()];
+  let n = 0;
+  for (const nom of ordre) {
+    const groupe = liste.filter(a => a.section === nom);
+    if (!groupe.length) continue;
+    n += groupe.length;
+    const s = el("section", "groupe");
+    const h = el("h2", "", nom);
+    h.append(el("span", "nb", groupe.length + (groupe.length > 1 ? " visuels" : " visuel")));
+    if (etat.onglet === "sessions" && nom === aujourdhui) h.append(el("span", "auj", "Aujourd'hui"));
+    s.append(h);
+    if (NOTES[nom]) s.append(el("p", "", NOTES[nom]));
+    const g = el("div", "grille");
+    groupe.forEach(a => g.append(carte(a)));
+    s.append(g);
+    contenu.append(s);
+  }
+  if (!n) contenu.append(el("p", "vide", "Aucune annonce en ligne dans cette vue pour le moment."));
+}
+
+document.querySelectorAll(".onglets button").forEach(b => b.addEventListener("click", () => {
+  etat.onglet = b.dataset.onglet; history.replaceState(null, "", "#" + etat.onglet); afficher(); window.scrollTo({ top: 0 });
+}));
+document.querySelectorAll(".langues button").forEach(b => b.addEventListener("click", () => { etat.langue = b.dataset.langue; afficher(); }));
+
+fetch("annonces.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  etat.donnees = d;
+  document.getElementById("maj").textContent = "Mis à jour le " + dateCourte(d.date, true);
+  for (const o of ["live", "sessions"])
+    document.querySelector("#t-" + o + " .nb").textContent = d.annonces.filter(a => a.onglet === o).length;
+  afficher();
+}).catch(() => { document.getElementById("contenu").append(el("p", "vide", "Les visuels n'ont pas pu être chargés. Rechargez la page.")); });
+</script>
+</body>
+</html>
