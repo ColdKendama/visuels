@@ -1,8 +1,8 @@
 {
- "mise_a_jour": "2026-12-17",
+ "mise_a_jour": "2026-12-18",
  "debut": "2026-07-01",
- "fin": "2026-12-16",
- "version": "27f076693e6a",
+ "fin": "2026-12-17",
+ "version": "420e059e7f39",
  "annonces": [
   {
    "id": "120251848677790518",
@@ -15,7 +15,7 @@
    "depuis": "2026-12-09",
    "image": "images/739749c5ef1c44a0582c84bc35f90a08.jpg",
    "mini": "images/min/739749c5ef1c44a0582c84bc35f90a08.jpg",
-   "lien": "https://fb.me/2eYtEidxI5c7mf1",
+   "lien": "https://fb.me/29zNjw9o7Th8EO6",
    "cartes": [
     {
      "image": "images/739749c5ef1c44a0582c84bc35f90a08.jpg",
@@ -42,7 +42,7 @@
      "mini": "images/min/2b760fbc9395ddd986f87ff930521b81.jpg"
     }
    ],
-   "carte": "c1"
+   "carte": "c51"
   },
   {
    "id": "120251848678570518",
@@ -55,7 +55,7 @@
    "depuis": "2026-12-09",
    "image": "images/1520870606604080.jpg",
    "mini": "images/min/1520870606604080.jpg",
-   "lien": "https://fb.me/2AaqECI7WhO1GGA",
+   "lien": "https://fb.me/2nPR3Qcygk8h1Ew",
    "duree": 11,
    "video": "videos/1520870606604080.mp4",
    "carte": "c2"
@@ -71,10 +71,10 @@
    "depuis": "2026-12-09",
    "image": "images/1491372142972647.jpg",
    "mini": "images/min/1491372142972647.jpg",
-   "lien": "https://fb.me/zab602yKCKoaChG",
+   "lien": "https://fb.me/1YPlyeLOKKX9a5T",
    "duree": 22,
    "video": "videos/1491372142972647.mp4",
-   "carte": "c3"
+   "carte": "c12"
   },
   {
    "id": "120251848679130518",
@@ -87,8 +87,8 @@
    "depuis": "2026-12-09",
    "image": "images/31dc10230e4c65c84502bb3e07a76d38.jpg",
    "mini": "images/min/31dc10230e4c65c84502bb3e07a76d38.jpg",
-   "lien": "https://fb.me/1S784u9apAUkhK2",
-   "carte": "c4"
+   "lien": "https://fb.me/1Wwtty6rT5BqqTY",
+   "carte": "c52"
   },
   {
    "id": "120251848679420518",
@@ -101,8 +101,8 @@
    "depuis": "2026-12-09",
    "image": "images/9ac923a7db55600b0ba11880073a9ecf.jpg",
    "mini": "images/min/9ac923a7db55600b0ba11880073a9ecf.jpg",
-   "lien": "https://fb.me/1Y5FbPKFQQpOaHy",
-   "carte": "c5"
+   "lien": "https://fb.me/1XQTDX5w1LHlxB4",
+   "carte": "c27"
   },
   {
    "id": "120251848679550518",
@@ -115,10 +115,10 @@
    "depuis": "2026-12-09",
    "image": "images/1482232374043125.jpg",
    "mini": "images/min/1482232374043125.jpg",
-   "lien": "https://fb.me/2IriSlrPmE46S4p",
+   "lien": "https://fb.me/1XOQ5caiOrVqEDy",
    "duree": 10,
    "video": "videos/1482232374043125.mp4",
-   "carte": "c6"
+   "carte": "c13"
   },
   {
    "id": "120251848681660518",
@@ -131,7 +131,7 @@
    "depuis": "2026-12-09",
    "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
    "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg",
-   "lien": "https://fb.me/2bfDJoGpcSZqVmB",
+   "lien": "https://fb.me/2gPYWVkMIOZdQ0P",
    "cartes": [
     {
      "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
@@ -150,7 +150,7 @@
      "mini": "images/min/30b45a71d88c063be1d26466b97f7c35.jpg"
     }
    ],
-   "carte": "c7"
+   "carte": "c53"
   },
   {
    "id": "120251848682560518",
@@ -163,8 +163,8 @@
    "depuis": "2026-12-09",
    "image": "images/1b7cc137cb5c602abdc8c2f21db470db.jpg",
    "mini": "images/min/1b7cc137cb5c602abdc8c2f21db470db.jpg",
-   "lien": "https://fb.me/2gMR6R0Un30GwSu",
-   "carte": "c8"
+   "lien": "https://fb.me/2ck9BSD7pmyiyky",
+   "carte": "c54"
   },
   {
    "id": "120251848680590518",
@@ -177,8 +177,8 @@
    "depuis": "2026-12-09",
    "image": "images/b90e7fcff0be021820358137a9180f1f.jpg",
    "mini": "images/min/b90e7fcff0be021820358137a9180f1f.jpg",
-   "lien": "https://fb.me/2nxNN3qdibn4Fk9",
-   "carte": "c9"
+   "lien": "https://fb.me/1XGEK73ECr8WRJ4",
+   "carte": "c55"
   },
   {
    "id": "120251848682230518",
@@ -191,8 +191,8 @@
    "depuis": "2026-12-09",
    "image": "images/0a4d2444b8a1e01a28cfb8dccc239f47.jpg",
    "mini": "images/min/0a4d2444b8a1e01a28cfb8dccc239f47.jpg",
-   "lien": "https://fb.me/qCnnQFYPPTNcE3p",
-   "carte": "c10"
+   "lien": "https://fb.me/24gUxrmgllwpcY2",
+   "carte": "c56"
   },
   {
    "id": "120251848681100518",
@@ -205,8 +205,8 @@
    "depuis": "2026-12-09",
    "image": "images/1c45df6826007f2c0733edbcc4461bb0.jpg",
    "mini": "images/min/1c45df6826007f2c0733edbcc4461bb0.jpg",
-   "lien": "https://fb.me/26dR2eLr3xWbQMe",
-   "carte": "c11"
+   "lien": "https://fb.me/1XcybxfxZ9XfnEA",
+   "carte": "c57"
   },
   {
    "id": "120251848682080518",
@@ -219,38 +219,10 @@
    "depuis": "2026-12-09",
    "image": "images/1197050899649446.jpg",
    "mini": "images/min/1197050899649446.jpg",
-   "lien": "https://fb.me/1Xufz6EwXFKhCNX",
+   "lien": "https://fb.me/2bq1tDSlTHn3N6i",
    "duree": 10,
    "video": "videos/1197050899649446.mp4",
-   "carte": "c12"
-  },
-  {
-   "id": "120251719020570518",
-   "concept": "Resolution",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Prenez une longueur d’avance sur les résolutions du Nouvel An. Même pendant les Fêtes, Équilibre est là! Consultez gratuitement en apnée du sommeil.",
-   "depuis": "2026-12-01",
-   "image": "images/f84329e7c6fa91331893cab898f4b8d1.jpg",
-   "mini": "images/min/f84329e7c6fa91331893cab898f4b8d1.jpg",
-   "lien": "https://fb.me/2iLdewCds9Hvj6E",
-   "carte": "c14"
-  },
-  {
-   "id": "120251719019640518",
-   "concept": "Resolution",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Prenez une longueur d’avance sur les résolutions du Nouvel An. Même pendant les Fêtes, Équilibre est là! Consultez gratuitement en apnée du sommeil.",
-   "depuis": "2026-12-01",
-   "image": "images/f84329e7c6fa91331893cab898f4b8d1.jpg",
-   "mini": "images/min/f84329e7c6fa91331893cab898f4b8d1.jpg",
-   "lien": "https://fb.me/2nW7gvEBCFdqsby",
-   "carte": "c14"
+   "carte": "c58"
   },
   {
    "id": "120251719017660518",
@@ -263,78 +235,36 @@
    "depuis": "2026-12-01",
    "image": "images/f84329e7c6fa91331893cab898f4b8d1.jpg",
    "mini": "images/min/f84329e7c6fa91331893cab898f4b8d1.jpg",
-   "lien": "https://fb.me/28f0KG3mg4Mgg96",
-   "carte": "c14"
+   "lien": "https://fb.me/2kuWs9d5wnjiLDn",
+   "carte": "c6"
   },
   {
-   "id": "120251267049580518",
-   "concept": "Changement Saisonnier C",
+   "id": "120251719019640518",
+   "concept": "Resolution",
    "section": "AP",
    "actif": true,
    "format": "Image",
    "titre": "Téléconsultation sans frais",
-   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
-   "depuis": "2026-11-02",
-   "image": "images/0bdc7871c8621649afbf8420ddaac910.jpg",
-   "mini": "images/min/0bdc7871c8621649afbf8420ddaac910.jpg",
-   "lien": "https://fb.me/2v82Uv1C0aZT0Jn",
-   "carte": "c20"
+   "texte": "Prenez une longueur d’avance sur les résolutions du Nouvel An. Même pendant les Fêtes, Équilibre est là! Consultez gratuitement en apnée du sommeil.",
+   "depuis": "2026-12-01",
+   "image": "images/f84329e7c6fa91331893cab898f4b8d1.jpg",
+   "mini": "images/min/f84329e7c6fa91331893cab898f4b8d1.jpg",
+   "lien": "https://fb.me/1UQG42rWgXpxKs8",
+   "carte": "c6"
   },
   {
-   "id": "120251267049210518",
-   "concept": "Changement Saisonnier C",
+   "id": "120251719020570518",
+   "concept": "Resolution",
    "section": "AP",
    "actif": true,
    "format": "Image",
    "titre": "Téléconsultation sans frais",
-   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
-   "depuis": "2026-11-02",
-   "image": "images/0bdc7871c8621649afbf8420ddaac910.jpg",
-   "mini": "images/min/0bdc7871c8621649afbf8420ddaac910.jpg",
-   "lien": "https://fb.me/1SiTtEY0UaEG9nd",
-   "carte": "c20"
-  },
-  {
-   "id": "120251267047570518",
-   "concept": "Changement Saisonnier B",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
-   "depuis": "2026-11-02",
-   "image": "images/7691fdebdab0c65198d4054b24bd93cd.jpg",
-   "mini": "images/min/7691fdebdab0c65198d4054b24bd93cd.jpg",
-   "lien": "https://fb.me/z9fvfB6gppYK3M1",
-   "carte": "c21"
-  },
-  {
-   "id": "120251267044790518",
-   "concept": "Changement Saisonnier B",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
-   "depuis": "2026-11-02",
-   "image": "images/7691fdebdab0c65198d4054b24bd93cd.jpg",
-   "mini": "images/min/7691fdebdab0c65198d4054b24bd93cd.jpg",
-   "lien": "https://fb.me/2AsAHLryqgtcc68",
-   "carte": "c21"
-  },
-  {
-   "id": "120251267044480518",
-   "concept": "Changement Saisonnier B",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
-   "depuis": "2026-11-02",
-   "image": "images/7691fdebdab0c65198d4054b24bd93cd.jpg",
-   "mini": "images/min/7691fdebdab0c65198d4054b24bd93cd.jpg",
-   "lien": "https://fb.me/27j2Z2iQVV57K0K",
-   "carte": "c21"
+   "texte": "Prenez une longueur d’avance sur les résolutions du Nouvel An. Même pendant les Fêtes, Équilibre est là! Consultez gratuitement en apnée du sommeil.",
+   "depuis": "2026-12-01",
+   "image": "images/f84329e7c6fa91331893cab898f4b8d1.jpg",
+   "mini": "images/min/f84329e7c6fa91331893cab898f4b8d1.jpg",
+   "lien": "https://fb.me/1YExt02g3FiM9e7",
+   "carte": "c6"
   },
   {
    "id": "120251267039780518",
@@ -347,22 +277,8 @@
    "depuis": "2026-11-02",
    "image": "images/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
    "mini": "images/min/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
-   "lien": "https://fb.me/1VHyRYNNrSdEEou",
-   "carte": "c22"
-  },
-  {
-   "id": "120251267048330518",
-   "concept": "Changement Saisonnier C",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
-   "depuis": "2026-11-02",
-   "image": "images/0bdc7871c8621649afbf8420ddaac910.jpg",
-   "mini": "images/min/0bdc7871c8621649afbf8420ddaac910.jpg",
-   "lien": "https://fb.me/1Y4GMnyqXkyDOjt",
-   "carte": "c20"
+   "lien": "https://fb.me/1YLmhc0cdoM8Uha",
+   "carte": "c9"
   },
   {
    "id": "120251267043650518",
@@ -375,54 +291,36 @@
    "depuis": "2026-11-02",
    "image": "images/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
    "mini": "images/min/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
-   "lien": "https://fb.me/29IisIQWn2Ow5UY",
-   "carte": "c22"
+   "lien": "https://fb.me/27jMI4dkwtpu66y",
+   "carte": "c9"
   },
   {
-   "id": "120251267044190518",
-   "concept": "Changement Saisonnier A",
+   "id": "120251267044480518",
+   "concept": "Changement Saisonnier B",
    "section": "AP",
    "actif": true,
    "format": "Image",
    "titre": "Téléconsultation sans frais",
    "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
    "depuis": "2026-11-02",
-   "image": "images/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
-   "mini": "images/min/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
-   "lien": "https://fb.me/2sFMdX0dQLikNr8",
-   "carte": "c22"
+   "image": "images/7691fdebdab0c65198d4054b24bd93cd.jpg",
+   "mini": "images/min/7691fdebdab0c65198d4054b24bd93cd.jpg",
+   "lien": "https://fb.me/2c8dLMJL7ZoAQ0V",
+   "carte": "c15"
   },
   {
-   "id": "120251267038720518",
-   "concept": "Charles",
+   "id": "120251267049210518",
+   "concept": "Changement Saisonnier C",
    "section": "AP",
    "actif": true,
-   "format": "Vidéo",
+   "format": "Image",
    "titre": "Téléconsultation sans frais",
-   "texte": "« Je ne fais pas d’apnée du sommeil! » 😴 Et si les signes étaient pourtant bien présents? Fatigue persistante, somnolence… Certains symptômes méritent qu’on s’y attarde.",
+   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
    "depuis": "2026-11-02",
-   "image": "images/1142088398338934.jpg",
-   "mini": "images/min/1142088398338934.jpg",
-   "lien": "https://fb.me/2e8nPaa3Qv8ldIQ",
-   "duree": 18,
-   "video": "videos/1142088398338934.mp4",
-   "carte": "c39"
-  },
-  {
-   "id": "120251267037640518",
-   "concept": "Charles",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Téléconsultation sans frais",
-   "texte": "« Je ne fais pas d’apnée du sommeil! » 😴 Et si les signes étaient pourtant bien présents? Fatigue persistante, somnolence… Certains symptômes méritent qu’on s’y attarde.",
-   "depuis": "2026-11-02",
-   "image": "images/1142088398338934.jpg",
-   "mini": "images/min/1142088398338934.jpg",
-   "lien": "https://fb.me/2hDZ7iJcIKbPDZA",
-   "duree": 18,
-   "video": "videos/1142088398338934.mp4",
-   "carte": "c39"
+   "image": "images/0bdc7871c8621649afbf8420ddaac910.jpg",
+   "mini": "images/min/0bdc7871c8621649afbf8420ddaac910.jpg",
+   "lien": "https://fb.me/26MWSp17dpO0udd",
+   "carte": "c19"
   },
   {
    "id": "120251267034880518",
@@ -435,38 +333,112 @@
    "depuis": "2026-11-02",
    "image": "images/1142088398338934.jpg",
    "mini": "images/min/1142088398338934.jpg",
-   "lien": "https://fb.me/2tAjmA5Uf5C9GLA",
+   "lien": "https://fb.me/1XIhDMRA7yx0K4l",
    "duree": 18,
    "video": "videos/1142088398338934.mp4",
-   "carte": "c39"
-  },
-  {
-   "id": "120251183981090518",
-   "concept": "TV",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Encore un épisode manqué? 📺 La somnolence fréquente peut être liée à l'apnée du sommeil. Téléconsultation sans frais chez Équilibre!",
-   "depuis": "2026-10-27",
-   "image": "images/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
-   "mini": "images/min/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
-   "lien": "https://fb.me/24TBkAEVlu3xeaa",
    "carte": "c24"
   },
   {
-   "id": "120251183979510518",
-   "concept": "Hockey",
+   "id": "120251267037640518",
+   "concept": "Charles",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "« Je ne fais pas d’apnée du sommeil! » 😴 Et si les signes étaient pourtant bien présents? Fatigue persistante, somnolence… Certains symptômes méritent qu’on s’y attarde.",
+   "depuis": "2026-11-02",
+   "image": "images/1142088398338934.jpg",
+   "mini": "images/min/1142088398338934.jpg",
+   "lien": "https://fb.me/2acCUBa4HecGNTG",
+   "duree": 18,
+   "video": "videos/1142088398338934.mp4",
+   "carte": "c24"
+  },
+  {
+   "id": "120251267048330518",
+   "concept": "Changement Saisonnier C",
    "section": "AP",
    "actif": true,
    "format": "Image",
    "titre": "Téléconsultation sans frais",
-   "texte": "S'endormir devant la télé, ça arrive. Mais lorsque la somnolence devient fréquente, ça vaut la peine de s'y intéresser.",
-   "depuis": "2026-10-27",
-   "image": "images/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
-   "mini": "images/min/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
-   "lien": "https://fb.me/27A5hRGBiptePgF",
-   "carte": "c34"
+   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
+   "depuis": "2026-11-02",
+   "image": "images/0bdc7871c8621649afbf8420ddaac910.jpg",
+   "mini": "images/min/0bdc7871c8621649afbf8420ddaac910.jpg",
+   "lien": "https://fb.me/35Y1zwkPzQ4MaOq",
+   "carte": "c19"
+  },
+  {
+   "id": "120251267044790518",
+   "concept": "Changement Saisonnier B",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
+   "depuis": "2026-11-02",
+   "image": "images/7691fdebdab0c65198d4054b24bd93cd.jpg",
+   "mini": "images/min/7691fdebdab0c65198d4054b24bd93cd.jpg",
+   "lien": "https://fb.me/2s7fSyLG67wqx9h",
+   "carte": "c15"
+  },
+  {
+   "id": "120251267038720518",
+   "concept": "Charles",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "« Je ne fais pas d’apnée du sommeil! » 😴 Et si les signes étaient pourtant bien présents? Fatigue persistante, somnolence… Certains symptômes méritent qu’on s’y attarde.",
+   "depuis": "2026-11-02",
+   "image": "images/1142088398338934.jpg",
+   "mini": "images/min/1142088398338934.jpg",
+   "lien": "https://fb.me/23EmkWddY0cGLst",
+   "duree": 18,
+   "video": "videos/1142088398338934.mp4",
+   "carte": "c24"
+  },
+  {
+   "id": "120251267044190518",
+   "concept": "Changement Saisonnier A",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
+   "depuis": "2026-11-02",
+   "image": "images/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
+   "mini": "images/min/bed5deb0c546fd12b6a01b6bdcaea97c.jpg",
+   "lien": "https://fb.me/1Yq8YvktZu1SU0h",
+   "carte": "c9"
+  },
+  {
+   "id": "120251267047570518",
+   "concept": "Changement Saisonnier B",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
+   "depuis": "2026-11-02",
+   "image": "images/7691fdebdab0c65198d4054b24bd93cd.jpg",
+   "mini": "images/min/7691fdebdab0c65198d4054b24bd93cd.jpg",
+   "lien": "https://fb.me/2tMRpntK2vozbwV",
+   "carte": "c15"
+  },
+  {
+   "id": "120251267049580518",
+   "concept": "Changement Saisonnier C",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "🍂 Moins de lumière, moins d'énergie… Et si le sommeil avait aussi son rôle à jouer? Parlez-en à un inhalothérapeute lors d'une téléconsultation sans frais!",
+   "depuis": "2026-11-02",
+   "image": "images/0bdc7871c8621649afbf8420ddaac910.jpg",
+   "mini": "images/min/0bdc7871c8621649afbf8420ddaac910.jpg",
+   "lien": "https://fb.me/28ueHmQLPGB2vkG",
+   "carte": "c19"
   },
   {
    "id": "120251183979030518",
@@ -479,22 +451,8 @@
    "depuis": "2026-10-27",
    "image": "images/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
    "mini": "images/min/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
-   "lien": "https://fb.me/25uBr2M0dfBjlTv",
-   "carte": "c34"
-  },
-  {
-   "id": "120251183983280518",
-   "concept": "TV",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Encore un épisode manqué? 📺 La somnolence fréquente peut être liée à l'apnée du sommeil. Téléconsultation sans frais chez Équilibre!",
-   "depuis": "2026-10-27",
-   "image": "images/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
-   "mini": "images/min/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
-   "lien": "https://fb.me/2dzYfCc9UeG9hAo",
-   "carte": "c24"
+   "lien": "https://fb.me/2cH8PvuWbzk5rVN",
+   "carte": "c14"
   },
   {
    "id": "120251183982150518",
@@ -507,8 +465,50 @@
    "depuis": "2026-10-27",
    "image": "images/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
    "mini": "images/min/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
-   "lien": "https://fb.me/1UIbQAP0XHxm0Le",
-   "carte": "c24"
+   "lien": "https://fb.me/1VCMQTXcRgNzxPz",
+   "carte": "c23"
+  },
+  {
+   "id": "120251183981090518",
+   "concept": "TV",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Encore un épisode manqué? 📺 La somnolence fréquente peut être liée à l'apnée du sommeil. Téléconsultation sans frais chez Équilibre!",
+   "depuis": "2026-10-27",
+   "image": "images/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
+   "mini": "images/min/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
+   "lien": "https://fb.me/267X9MY5HZOTInL",
+   "carte": "c23"
+  },
+  {
+   "id": "120251183979510518",
+   "concept": "Hockey",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "S'endormir devant la télé, ça arrive. Mais lorsque la somnolence devient fréquente, ça vaut la peine de s'y intéresser.",
+   "depuis": "2026-10-27",
+   "image": "images/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
+   "mini": "images/min/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
+   "lien": "https://fb.me/24VCNSvMtToetva",
+   "carte": "c14"
+  },
+  {
+   "id": "120251183983280518",
+   "concept": "TV",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Encore un épisode manqué? 📺 La somnolence fréquente peut être liée à l'apnée du sommeil. Téléconsultation sans frais chez Équilibre!",
+   "depuis": "2026-10-27",
+   "image": "images/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
+   "mini": "images/min/ada7da389d5ef1d8c255e21cb6ccd57b.jpg",
+   "lien": "https://fb.me/zoJR6RrhTSxTY16",
+   "carte": "c23"
   },
   {
    "id": "120251183980110518",
@@ -521,207 +521,11 @@
    "depuis": "2026-10-27",
    "image": "images/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
    "mini": "images/min/040a6e1e932ed7fc59a12b9ccb5cf819.jpg",
-   "lien": "https://fb.me/1YDjhm20jLI0Cpb",
-   "carte": "c34"
+   "lien": "https://fb.me/qzn5lbU0szPqG8C",
+   "carte": "c14"
   },
   {
-   "id": "120250862926210518",
-   "concept": "Sommeil réparateur",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
-   "depuis": "2026-10-06",
-   "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
-   "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
-   "lien": "https://fb.me/28VVMYZkPqCFKWa",
-   "carte": "c25"
-  },
-  {
-   "id": "120250862907760518",
-   "concept": "Pré-examen",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Pré-examen gratuit",
-   "texte": "Fatigue persistante? Ronflements? Ça pourrait être l’apnée du sommeil. Obtenez rapidement un pré-examen sans frais, ni engagement.",
-   "depuis": "2026-10-06",
-   "image": "images/502909452-23899733072977065-3036609029007139835-n.jpg",
-   "mini": "images/min/502909452-23899733072977065-3036609029007139835-n.jpg",
-   "lien": "https://fb.me/2h5gnPM1rjX21G7",
-   "carte": "c26"
-  },
-  {
-   "id": "120250862929390518",
-   "concept": "Comparaison prix",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Inhalothérapeutes certifiés",
-   "texte": "Obtenez-en plus, pour moins ! Profitez d’un traitement CPAP complet avec appareil Philips, accessoires, suivis personnalisés et garantie de 5 ans.",
-   "depuis": "2026-10-06",
-   "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
-   "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
-   "lien": "https://fb.me/2cR8hMd0kybNdZi",
-   "carte": "c30"
-  },
-  {
-   "id": "120250862902340518",
-   "concept": "Sommeil réparateur",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
-   "depuis": "2026-10-06",
-   "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
-   "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
-   "lien": "https://fb.me/2osyThpIkG07TkS",
-   "carte": "c25"
-  },
-  {
-   "id": "120250862904350518",
-   "concept": "SleepImage image Alt2",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si dépister l’apnée du sommeil était plus simple que vous le pensiez? Débutez votre démarche en prenant rendez-vous pour une téléconsultation sans frais ni engagement.",
-   "depuis": "2026-10-06",
-   "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
-   "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
-   "lien": "https://fb.me/2ig340ZUE4XQ84f",
-   "carte": "c28"
-  },
-  {
-   "id": "120250862905270518",
-   "concept": "Consultation BOF",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
-   "depuis": "2026-10-06",
-   "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
-   "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
-   "lien": "https://fb.me/25BhYEuvWNTL2p8",
-   "carte": "c35"
-  },
-  {
-   "id": "120250862924800518",
-   "concept": "Citation Camille 1",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "L’apnée du sommeil peut affecter bien plus que vos nuits. Faites le premier pas pour mieux comprendre votre sommeil en consultant un inhalothérapeute sans frais.",
-   "depuis": "2026-10-06",
-   "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
-   "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
-   "lien": "https://fb.me/25bT6PIgKe5JLfn",
-   "carte": "c37"
-  },
-  {
-   "id": "120250862913270518",
-   "concept": "Consultation BOF",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
-   "depuis": "2026-10-06",
-   "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
-   "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
-   "lien": "https://fb.me/24u4BhnFKG2PrYK",
-   "carte": "c35"
-  },
-  {
-   "id": "120250862915300518",
-   "concept": "SleepImage image Alt2",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si dépister l’apnée du sommeil était plus simple que vous le pensiez? Débutez votre démarche en prenant rendez-vous pour une téléconsultation sans frais ni engagement.",
-   "depuis": "2026-10-06",
-   "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
-   "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
-   "lien": "https://fb.me/2oOJ0M9rL5gvnis",
-   "carte": "c28"
-  },
-  {
-   "id": "120250862903930518",
-   "concept": "Citation Camille 1",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "L’apnée du sommeil peut affecter bien plus que vos nuits. Faites le premier pas pour mieux comprendre votre sommeil en consultant un inhalothérapeute sans frais.",
-   "depuis": "2026-10-06",
-   "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
-   "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
-   "lien": "https://fb.me/Dr9bQBsIU88N2MA",
-   "carte": "c37"
-  },
-  {
-   "id": "120250862902980518",
-   "concept": "SleepImage image B",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Faites le premier pas",
-   "texte": "Et si votre test de dépistage ressemblait presque à une nuit comme les autres? Découvrez le dépistage à domicile avec la bague SleepImage.",
-   "depuis": "2026-10-06",
-   "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
-   "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
-   "lien": "https://fb.me/2l2MUBhwOa7wvOS",
-   "carte": "c31"
-  },
-  {
-   "id": "120250862930280518",
-   "concept": "Pré-examen",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Pré-examen gratuit",
-   "texte": "Fatigue persistante? Ronflements? Ça pourrait être l’apnée du sommeil. Obtenez rapidement un pré-examen sans frais, ni engagement.",
-   "depuis": "2026-10-06",
-   "image": "images/502909452-23899733072977065-3036609029007139835-n.jpg",
-   "mini": "images/min/502909452-23899733072977065-3036609029007139835-n.jpg",
-   "lien": "https://fb.me/1XTKFjI3zNxwQU3",
-   "carte": "c26"
-  },
-  {
-   "id": "120250862916350518",
-   "concept": "SleepImage image B",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Faites le premier pas",
-   "texte": "Et si votre test de dépistage ressemblait presque à une nuit comme les autres? Découvrez le dépistage à domicile avec la bague SleepImage.",
-   "depuis": "2026-10-06",
-   "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
-   "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
-   "lien": "https://fb.me/28VEiPiu8RqsLmZ",
-   "carte": "c31"
-  },
-  {
-   "id": "120250862902630518",
-   "concept": "Comparaison prix",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Inhalothérapeutes certifiés",
-   "texte": "Obtenez-en plus, pour moins ! Profitez d’un traitement CPAP complet avec appareil Philips, accessoires, suivis personnalisés et garantie de 5 ans.",
-   "depuis": "2026-10-06",
-   "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
-   "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
-   "lien": "https://fb.me/25eyeFBHq6exqre",
-   "carte": "c30"
-  },
-  {
-   "id": "120250862900820518",
+   "id": "120250862919810518",
    "concept": "SleepImage video CTA Decouvrez",
    "section": "AP",
    "actif": true,
@@ -731,106 +535,10 @@
    "depuis": "2026-10-06",
    "image": "images/2068491807109808.jpg",
    "mini": "images/min/2068491807109808.jpg",
-   "lien": "https://fb.me/zpS6PA1M8p4AfGm",
+   "lien": "https://fb.me/2nurMQM9VzAsknN",
    "duree": 11,
    "video": "videos/2068491807109808.mp4",
-   "carte": "c45"
-  },
-  {
-   "id": "120250862901440518",
-   "concept": "SleepImage video",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Vous pensez faire de l'apnée du sommeil? Faites le premier pas vers un diagnostic en prenant rendez-vous pour une téléconsultation initiale sans frais.",
-   "depuis": "2026-10-06",
-   "image": "images/1063067233214631.jpg",
-   "mini": "images/min/1063067233214631.jpg",
-   "lien": "https://fb.me/25RJrO9JLVHzH15",
-   "duree": 11,
-   "video": "videos/1063067233214631.mp4",
-   "carte": "c2"
-  },
-  {
-   "id": "120250862901250518",
-   "concept": "Hamac VF",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Votre partenaire vous parle plus souvent de vos ronflements que de sa journée? Il est peut-être temps de vérifier si l'apnée du sommeil est en cause! Débutez par une téléconsultation sans frais.",
-   "depuis": "2026-10-06",
-   "image": "images/4611527485838054.jpg",
-   "mini": "images/min/4611527485838054.jpg",
-   "lien": "https://fb.me/29iARbEJw1yTnTd",
-   "duree": 12,
-   "video": "videos/4611527485838054.mp4",
-   "carte": "c56"
-  },
-  {
-   "id": "120250862901710518",
-   "concept": "Sleep Image générique",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Consultation sans frais",
-   "texte": "L'anneau SleepImage : un dépistage confortable à domicile! Consultation sans frais avec un inhalothérapeute certifié.",
-   "depuis": "2026-10-06",
-   "image": "images/827594759986017.jpg",
-   "mini": "images/min/827594759986017.jpg",
-   "lien": "https://fb.me/1YBbfk6y7i4AyA2",
-   "duree": 11,
-   "video": "videos/827594759986017.mp4",
-   "carte": "c53"
-  },
-  {
-   "id": "120250862903350518",
-   "concept": "Hamac CTA Decouvrez",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Avant de faire chambre à part à cause de vos ronflements… Découvrez SleepImage: un test de dépistage à domicile réalisé à l’aide d’une simple bague à porter la nuit!",
-   "depuis": "2026-10-06",
-   "image": "images/2304099803749000.jpg",
-   "mini": "images/min/2304099803749000.jpg",
-   "lien": "https://fb.me/2nwecu1F9ferHl4",
-   "duree": 12,
-   "video": "videos/2304099803749000.mp4",
-   "carte": "c55"
-  },
-  {
-   "id": "120250862928230518",
-   "concept": "Sleep Image générique",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Consultation sans frais",
-   "texte": "L'anneau SleepImage : un dépistage confortable à domicile! Consultation sans frais avec un inhalothérapeute certifié.",
-   "depuis": "2026-10-06",
-   "image": "images/827594759986017.jpg",
-   "mini": "images/min/827594759986017.jpg",
-   "lien": "https://fb.me/25sPhVka5CRPan7",
-   "duree": 11,
-   "video": "videos/827594759986017.mp4",
-   "carte": "c53"
-  },
-  {
-   "id": "120250862910090518",
-   "concept": "SleepImage video",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Vous pensez faire de l'apnée du sommeil? Faites le premier pas vers un diagnostic en prenant rendez-vous pour une téléconsultation initiale sans frais.",
-   "depuis": "2026-10-06",
-   "image": "images/1063067233214631.jpg",
-   "mini": "images/min/1063067233214631.jpg",
-   "lien": "https://fb.me/1XdCgWyTRqrN5ns",
-   "duree": 11,
-   "video": "videos/1063067233214631.mp4",
-   "carte": "c2"
+   "carte": "c8"
   },
   {
    "id": "120250862912100518",
@@ -843,10 +551,24 @@
    "depuis": "2026-10-06",
    "image": "images/2304099803749000.jpg",
    "mini": "images/min/2304099803749000.jpg",
-   "lien": "https://fb.me/1YS2Ap4CXORKxQT",
+   "lien": "https://fb.me/1X5JCPHKlC7RnzC",
    "duree": 12,
    "video": "videos/2304099803749000.mp4",
-   "carte": "c55"
+   "carte": "c10"
+  },
+  {
+   "id": "120250862929390518",
+   "concept": "Comparaison prix",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Inhalothérapeutes certifiés",
+   "texte": "Obtenez-en plus, pour moins ! Profitez d’un traitement CPAP complet avec appareil Philips, accessoires, suivis personnalisés et garantie de 5 ans.",
+   "depuis": "2026-10-06",
+   "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
+   "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
+   "lien": "https://fb.me/2mERvWao5isLkrh",
+   "carte": "c29"
   },
   {
    "id": "120250862914450518",
@@ -859,10 +581,304 @@
    "depuis": "2026-10-06",
    "image": "images/4611527485838054.jpg",
    "mini": "images/min/4611527485838054.jpg",
-   "lien": "https://fb.me/26Cn8g0f4Q18D8c",
+   "lien": "https://fb.me/1SIDKRsgSQ9Z9er",
    "duree": 12,
    "video": "videos/4611527485838054.mp4",
-   "carte": "c56"
+   "carte": "c22"
+  },
+  {
+   "id": "120250862916350518",
+   "concept": "SleepImage image B",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Faites le premier pas",
+   "texte": "Et si votre test de dépistage ressemblait presque à une nuit comme les autres? Découvrez le dépistage à domicile avec la bague SleepImage.",
+   "depuis": "2026-10-06",
+   "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
+   "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
+   "lien": "https://fb.me/2ovybykJQGJnhhr",
+   "carte": "c30"
+  },
+  {
+   "id": "120250862910090518",
+   "concept": "SleepImage video",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Vous pensez faire de l'apnée du sommeil? Faites le premier pas vers un diagnostic en prenant rendez-vous pour une téléconsultation initiale sans frais.",
+   "depuis": "2026-10-06",
+   "image": "images/1063067233214631.jpg",
+   "mini": "images/min/1063067233214631.jpg",
+   "lien": "https://fb.me/qzIX1DcjPSQDmku",
+   "duree": 11,
+   "video": "videos/1063067233214631.mp4",
+   "carte": "c2"
+  },
+  {
+   "id": "120250862928230518",
+   "concept": "Sleep Image générique",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Consultation sans frais",
+   "texte": "L'anneau SleepImage : un dépistage confortable à domicile! Consultation sans frais avec un inhalothérapeute certifié.",
+   "depuis": "2026-10-06",
+   "image": "images/827594759986017.jpg",
+   "mini": "images/min/827594759986017.jpg",
+   "lien": "https://fb.me/2f0hSQEBuGe8glp",
+   "duree": 11,
+   "video": "videos/827594759986017.mp4",
+   "carte": "c20"
+  },
+  {
+   "id": "120250862913270518",
+   "concept": "Consultation BOF",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
+   "depuis": "2026-10-06",
+   "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
+   "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
+   "lien": "https://fb.me/qyG2kK3UWf7uvEF",
+   "carte": "c31"
+  },
+  {
+   "id": "120250862915300518",
+   "concept": "SleepImage image Alt2",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si dépister l’apnée du sommeil était plus simple que vous le pensiez? Débutez votre démarche en prenant rendez-vous pour une téléconsultation sans frais ni engagement.",
+   "depuis": "2026-10-06",
+   "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
+   "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
+   "lien": "https://fb.me/2nost6qchSyyGDE",
+   "carte": "c11"
+  },
+  {
+   "id": "120250862930280518",
+   "concept": "Pré-examen",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Pré-examen gratuit",
+   "texte": "Fatigue persistante? Ronflements? Ça pourrait être l’apnée du sommeil. Obtenez rapidement un pré-examen sans frais, ni engagement.",
+   "depuis": "2026-10-06",
+   "image": "images/502909452-23899733072977065-3036609029007139835-n.jpg",
+   "mini": "images/min/502909452-23899733072977065-3036609029007139835-n.jpg",
+   "lien": "https://fb.me/2bZSIS8LGxEuwjC",
+   "carte": "c26"
+  },
+  {
+   "id": "120250862926210518",
+   "concept": "Sommeil réparateur",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
+   "depuis": "2026-10-06",
+   "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
+   "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
+   "lien": "https://fb.me/2h6npOjaRnG1sPM",
+   "carte": "c28"
+  },
+  {
+   "id": "120250862924800518",
+   "concept": "Citation Camille 1",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "L’apnée du sommeil peut affecter bien plus que vos nuits. Faites le premier pas pour mieux comprendre votre sommeil en consultant un inhalothérapeute sans frais.",
+   "depuis": "2026-10-06",
+   "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
+   "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
+   "lien": "https://fb.me/2bQF5b1HXRE9AJl",
+   "carte": "c4"
+  },
+  {
+   "id": "120250862901440518",
+   "concept": "SleepImage video",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Vous pensez faire de l'apnée du sommeil? Faites le premier pas vers un diagnostic en prenant rendez-vous pour une téléconsultation initiale sans frais.",
+   "depuis": "2026-10-06",
+   "image": "images/1063067233214631.jpg",
+   "mini": "images/min/1063067233214631.jpg",
+   "lien": "https://fb.me/1V6a01pjpBOItrP",
+   "duree": 11,
+   "video": "videos/1063067233214631.mp4",
+   "carte": "c2"
+  },
+  {
+   "id": "120250862903350518",
+   "concept": "Hamac CTA Decouvrez",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Avant de faire chambre à part à cause de vos ronflements… Découvrez SleepImage: un test de dépistage à domicile réalisé à l’aide d’une simple bague à porter la nuit!",
+   "depuis": "2026-10-06",
+   "image": "images/2304099803749000.jpg",
+   "mini": "images/min/2304099803749000.jpg",
+   "lien": "https://fb.me/29ox6FUDuUARVLn",
+   "duree": 12,
+   "video": "videos/2304099803749000.mp4",
+   "carte": "c10"
+  },
+  {
+   "id": "120250862900820518",
+   "concept": "SleepImage video CTA Decouvrez",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Faites le premier pas",
+   "texte": "Pas besoin de dormir en laboratoire pour réaliser un test de dépistage d'apnée du sommeil. Avec la bague SleepImage, c'est simple, confortable et rapide.",
+   "depuis": "2026-10-06",
+   "image": "images/2068491807109808.jpg",
+   "mini": "images/min/2068491807109808.jpg",
+   "lien": "https://fb.me/23fOn9B7QxpznJ7",
+   "duree": 11,
+   "video": "videos/2068491807109808.mp4",
+   "carte": "c8"
+  },
+  {
+   "id": "120250862901250518",
+   "concept": "Hamac VF",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Votre partenaire vous parle plus souvent de vos ronflements que de sa journée? Il est peut-être temps de vérifier si l'apnée du sommeil est en cause! Débutez par une téléconsultation sans frais.",
+   "depuis": "2026-10-06",
+   "image": "images/4611527485838054.jpg",
+   "mini": "images/min/4611527485838054.jpg",
+   "lien": "https://fb.me/2bzleDwDOXIA9t2",
+   "duree": 12,
+   "video": "videos/4611527485838054.mp4",
+   "carte": "c22"
+  },
+  {
+   "id": "120250862905270518",
+   "concept": "Consultation BOF",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
+   "depuis": "2026-10-06",
+   "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
+   "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
+   "lien": "https://fb.me/1YHp8GIiYNoGF7w",
+   "carte": "c31"
+  },
+  {
+   "id": "120250862903930518",
+   "concept": "Citation Camille 1",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "L’apnée du sommeil peut affecter bien plus que vos nuits. Faites le premier pas pour mieux comprendre votre sommeil en consultant un inhalothérapeute sans frais.",
+   "depuis": "2026-10-06",
+   "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
+   "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
+   "lien": "https://fb.me/1YEeZhK0ryG4ErM",
+   "carte": "c4"
+  },
+  {
+   "id": "120250862902980518",
+   "concept": "SleepImage image B",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Faites le premier pas",
+   "texte": "Et si votre test de dépistage ressemblait presque à une nuit comme les autres? Découvrez le dépistage à domicile avec la bague SleepImage.",
+   "depuis": "2026-10-06",
+   "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
+   "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
+   "lien": "https://fb.me/2DCMX0rF81pJRdA",
+   "carte": "c30"
+  },
+  {
+   "id": "120250862902630518",
+   "concept": "Comparaison prix",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Inhalothérapeutes certifiés",
+   "texte": "Obtenez-en plus, pour moins ! Profitez d’un traitement CPAP complet avec appareil Philips, accessoires, suivis personnalisés et garantie de 5 ans.",
+   "depuis": "2026-10-06",
+   "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
+   "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
+   "lien": "https://fb.me/zmz6Ekk3UVNC9x0",
+   "carte": "c29"
+  },
+  {
+   "id": "120250862904350518",
+   "concept": "SleepImage image Alt2",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si dépister l’apnée du sommeil était plus simple que vous le pensiez? Débutez votre démarche en prenant rendez-vous pour une téléconsultation sans frais ni engagement.",
+   "depuis": "2026-10-06",
+   "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
+   "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
+   "lien": "https://fb.me/28pbVQl4maZsR7v",
+   "carte": "c11"
+  },
+  {
+   "id": "120250862902340518",
+   "concept": "Sommeil réparateur",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
+   "depuis": "2026-10-06",
+   "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
+   "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
+   "lien": "https://fb.me/2DTnzZVV2wVJgIV",
+   "carte": "c28"
+  },
+  {
+   "id": "120250862901710518",
+   "concept": "Sleep Image générique",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Consultation sans frais",
+   "texte": "L'anneau SleepImage : un dépistage confortable à domicile! Consultation sans frais avec un inhalothérapeute certifié.",
+   "depuis": "2026-10-06",
+   "image": "images/827594759986017.jpg",
+   "mini": "images/min/827594759986017.jpg",
+   "lien": "https://fb.me/2F1nrnaR8sBYtI4",
+   "duree": 11,
+   "video": "videos/827594759986017.mp4",
+   "carte": "c20"
+  },
+  {
+   "id": "120250862907760518",
+   "concept": "Pré-examen",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Pré-examen gratuit",
+   "texte": "Fatigue persistante? Ronflements? Ça pourrait être l’apnée du sommeil. Obtenez rapidement un pré-examen sans frais, ni engagement.",
+   "depuis": "2026-10-06",
+   "image": "images/502909452-23899733072977065-3036609029007139835-n.jpg",
+   "mini": "images/min/502909452-23899733072977065-3036609029007139835-n.jpg",
+   "lien": "https://fb.me/2E7B6WOJ7kc1YMi",
+   "carte": "c26"
   },
   {
    "id": "120250863010820518",
@@ -875,7 +891,7 @@
    "depuis": "2026-10-06",
    "image": "images/a8152302bd1c5ef27371c5841cdd8e26.jpg",
    "mini": "images/min/a8152302bd1c5ef27371c5841cdd8e26.jpg",
-   "lien": "https://fb.me/1Z6j9yb293EX2xa",
+   "lien": "https://fb.me/1XRRZygFZQc67k7",
    "carte": "c59"
   },
   {
@@ -889,7 +905,7 @@
    "depuis": "2026-10-06",
    "image": "images/1474691980718588.jpg",
    "mini": "images/min/1474691980718588.jpg",
-   "lien": "https://fb.me/1XE8dKWpVFTlXjL",
+   "lien": "https://fb.me/1X7GFjVBAPO4UiP",
    "duree": 11,
    "video": "videos/1474691980718588.mp4",
    "carte": "c61"
@@ -932,7 +948,7 @@
      "mini": "images/min/2b760fbc9395ddd986f87ff930521b81.jpg"
     }
    ],
-   "carte": "c1"
+   "carte": "c51"
   },
   {
    "id": "120250862906850518",
@@ -969,22 +985,6 @@
     }
    ],
    "carte": "c103"
-  },
-  {
-   "id": "120250862919810518",
-   "concept": "SleepImage video CTA Decouvrez",
-   "section": "AP",
-   "actif": false,
-   "format": "Vidéo",
-   "titre": "Faites le premier pas",
-   "texte": "Pas besoin de dormir en laboratoire pour réaliser un test de dépistage d'apnée du sommeil. Avec la bague SleepImage, c'est simple, confortable et rapide.",
-   "depuis": "2026-10-06",
-   "image": "images/2068491807109808.jpg",
-   "mini": "images/min/2068491807109808.jpg",
-   "lien": "https://fb.me/2nWv4kr34jfNJzt",
-   "duree": 11,
-   "video": "videos/2068491807109808.mp4",
-   "carte": "c45"
   },
   {
    "id": "120250862922300518",
@@ -1024,7 +1024,7 @@
      "mini": "images/min/2b760fbc9395ddd986f87ff930521b81.jpg"
     }
    ],
-   "carte": "c1"
+   "carte": "c51"
   },
   {
    "id": "120250862931650518",
@@ -1136,7 +1136,7 @@
      "mini": "images/min/2b760fbc9395ddd986f87ff930521b81.jpg"
     }
    ],
-   "carte": "c1"
+   "carte": "c51"
   },
   {
    "id": "120250863012660518",
@@ -1155,18 +1155,168 @@
    "carte": "c72"
   },
   {
-   "id": "120250844788380518",
-   "concept": "Apnée sommeil",
+   "id": "120250844791750518",
+   "concept": "Citation pourquoi ai-je attendu 05",
    "section": "AP",
    "actif": true,
    "format": "Image",
-   "titre": "Consultation sans frais",
-   "texte": "Fatigue, baisse d'énergie, somnolence, perte de mémoire ? Et si c'était l'apnée du sommeil ?\n\nObtenez un rendez-vous rapidement avec nos inhalothérapeutes pour réaliser un examen diagnostique en apnée du sommeil. \n\nÉquilibre est la seule clinique au Québec à créditer le montant total de 350$ de l’examen à l’achat d’un appareil CPAP ou BiPAP.",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Combien de matins difficiles, de journées de fatigue et de nuits entrecoupées auriez-vous pu éviter? Il n’est pas trop tard pour agir. Réservez votre téléconsultation sans frais dès aujourd’hui.",
    "depuis": "2026-10-05",
-   "image": "images/567135527-25042786932024365-3651668012930459873-n.jpg",
-   "mini": "images/min/567135527-25042786932024365-3651668012930459873-n.jpg",
-   "lien": "https://fb.me/2j9DR1nfQQAV8ck",
-   "carte": "c16"
+   "image": "images/b17f6bcd8072614186237853174e8ada.jpg",
+   "mini": "images/min/b17f6bcd8072614186237853174e8ada.jpg",
+   "lien": "https://fb.me/1UOKPM2tct7fNHY",
+   "carte": "c1"
+  },
+  {
+   "id": "120250844770400518",
+   "concept": "SleepImage video",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Vous pensez faire de l'apnée du sommeil? Faites le premier pas vers un diagnostic en prenant rendez-vous pour une téléconsultation initiale sans frais.",
+   "depuis": "2026-10-05",
+   "image": "images/1063067233214631.jpg",
+   "mini": "images/min/1063067233214631.jpg",
+   "lien": "https://fb.me/2oEAeDTD85yNpdP",
+   "duree": 11,
+   "video": "videos/1063067233214631.mp4",
+   "carte": "c2"
+  },
+  {
+   "id": "120250844773870518",
+   "concept": "Méconnaissance Apnée B",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Ronflements, fatigue au réveil, somnolence durant la journée? 😴 Ne laissez pas ces symptômes affecter votre quotidien. Commencez par une téléconsultation gratuite et sans engagement avec notre équipe.",
+   "depuis": "2026-10-05",
+   "image": "images/b4e8ed1f25b167b5c39c991c6c610bf4.jpg",
+   "mini": "images/min/b4e8ed1f25b167b5c39c991c6c610bf4.jpg",
+   "lien": "https://fb.me/25iBY7koybuR3xO",
+   "carte": "c3"
+  },
+  {
+   "id": "120250844787270518",
+   "concept": "Citation Camille 1",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "L’apnée du sommeil peut affecter bien plus que vos nuits. Faites le premier pas pour mieux comprendre votre sommeil en consultant un inhalothérapeute sans frais.",
+   "depuis": "2026-10-05",
+   "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
+   "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
+   "lien": "https://fb.me/qxbt5vBkIQpXzVe",
+   "carte": "c4"
+  },
+  {
+   "id": "120250844785700518",
+   "concept": "Citation rapidité du dépistage",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Retrouver un sommeil réparateur est souvent plus rapide que vous le croyez. Faites le premier pas vers une meilleure qualité de vie avec une téléconsultation sans frais ni engagement.",
+   "depuis": "2026-10-05",
+   "image": "images/d5fe63cf69317c247ac844e0c8064926.jpg",
+   "mini": "images/min/d5fe63cf69317c247ac844e0c8064926.jpg",
+   "lien": "https://fb.me/1XwdZNTxdoC1cjL",
+   "carte": "c5"
+  },
+  {
+   "id": "120250844776070518",
+   "concept": "Citation rapidité du dépistage",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Retrouver un sommeil réparateur est souvent plus rapide que vous le croyez. Faites le premier pas vers une meilleure qualité de vie avec une téléconsultation sans frais ni engagement.",
+   "depuis": "2026-10-05",
+   "image": "images/59c79abc4b3de05993b532ad986c460a.jpg",
+   "mini": "images/min/59c79abc4b3de05993b532ad986c460a.jpg",
+   "lien": "https://fb.me/1XqWiVZuopiIM4M",
+   "carte": "c7"
+  },
+  {
+   "id": "120250844761480518",
+   "concept": "SleepImage video CTA Decouvrez",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Faites le premier pas",
+   "texte": "Pas besoin de dormir en laboratoire pour réaliser un test de dépistage d'apnée du sommeil. Avec la bague SleepImage, c'est simple, confortable et rapide.",
+   "depuis": "2026-10-05",
+   "image": "images/2068491807109808.jpg",
+   "mini": "images/min/2068491807109808.jpg",
+   "lien": "https://fb.me/2aFxM1kNRFhTWRY",
+   "duree": 11,
+   "video": "videos/2068491807109808.mp4",
+   "carte": "c8"
+  },
+  {
+   "id": "120250844772030518",
+   "concept": "Hamac CTA Decouvrez",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Avant de faire chambre à part à cause de vos ronflements… Découvrez SleepImage: un test de dépistage à domicile réalisé à l’aide d’une simple bague à porter la nuit!",
+   "depuis": "2026-10-05",
+   "image": "images/2304099803749000.jpg",
+   "mini": "images/min/2304099803749000.jpg",
+   "lien": "https://fb.me/25z0BYfdHyRyHdt",
+   "duree": 12,
+   "video": "videos/2304099803749000.mp4",
+   "carte": "c10"
+  },
+  {
+   "id": "120250844799660518",
+   "concept": "SleepImage image Alt2",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si dépister l’apnée du sommeil était plus simple que vous le pensiez? Débutez votre démarche en prenant rendez-vous pour une téléconsultation sans frais ni engagement.",
+   "depuis": "2026-10-05",
+   "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
+   "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
+   "lien": "https://fb.me/2dvTmKrk0vfdbfo",
+   "carte": "c11"
+  },
+  {
+   "id": "120250844760790518",
+   "concept": "Différence Équilibre AP - V3C",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Votre solution sommeil",
+   "texte": "Une approche simplifiée pour traiter l'apnée du sommeil: diagnostic rapide, accompagnement complet et solutions adaptées à vos besoins. Débutez par une consultation sans frais.",
+   "depuis": "2026-10-05",
+   "image": "images/1609140186828488.jpg",
+   "mini": "images/min/1609140186828488.jpg",
+   "lien": "https://fb.me/1XJRAaUzch7Zxam",
+   "duree": 22,
+   "video": "videos/1609140186828488.mp4",
+   "carte": "c12"
+  },
+  {
+   "id": "120250844759220518",
+   "concept": "Patients accompagnés",
+   "section": "AP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Consultation sans frais",
+   "texte": "Fatigue ? Ronflements ? Vous n’êtes pas seul ! Laissez-nous vous aider à retrouver un sommeil réparateur.",
+   "depuis": "2026-10-05",
+   "image": "images/1283192310539481.jpg",
+   "mini": "images/min/1283192310539481.jpg",
+   "lien": "https://fb.me/24W9FS1RXUSAWBJ",
+   "duree": 10,
+   "video": "videos/1283192310539481.mp4",
+   "carte": "c13"
   },
   {
    "id": "120250844789750518",
@@ -1179,7 +1329,7 @@
    "depuis": "2026-10-05",
    "image": "images/be7d8cd309000c267935e774a395c918.jpg",
    "mini": "images/min/be7d8cd309000c267935e774a395c918.jpg",
-   "lien": "https://fb.me/29ORkOnV6xmPA1S",
+   "lien": "https://fb.me/2p1oehNyCdfikq5",
    "cartes": [
     {
      "image": "images/be7d8cd309000c267935e774a395c918.jpg",
@@ -1206,105 +1356,7 @@
      "mini": "images/min/f22d88c95c01f5cfbdd76ca3f3d8141c.jpg"
     }
    ],
-   "carte": "c23"
-  },
-  {
-   "id": "120250844799660518",
-   "concept": "SleepImage image Alt2",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si dépister l’apnée du sommeil était plus simple que vous le pensiez? Débutez votre démarche en prenant rendez-vous pour une téléconsultation sans frais ni engagement.",
-   "depuis": "2026-10-05",
-   "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
-   "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
-   "lien": "https://fb.me/1Y8dLU1jWQPAhY8",
-   "carte": "c28"
-  },
-  {
-   "id": "120250844782920518",
-   "concept": "SleepImage image B",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Faites le premier pas",
-   "texte": "Et si votre test de dépistage ressemblait presque à une nuit comme les autres? Découvrez le dépistage à domicile avec la bague SleepImage.",
-   "depuis": "2026-10-05",
-   "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
-   "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
-   "lien": "https://fb.me/2hteNlTnchatwhv",
-   "carte": "c31"
-  },
-  {
-   "id": "120250844763420518",
-   "concept": "Sleep Image générique",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Consultation sans frais",
-   "texte": "Dépistage de l’apnée du sommeil simple et confortable à domicile. Consultation sans frais avec un inhalothérapeute certifié.",
-   "depuis": "2026-10-05",
-   "image": "images/9ac923a7db55600b0ba11880073a9ecf.jpg",
-   "mini": "images/min/9ac923a7db55600b0ba11880073a9ecf.jpg",
-   "lien": "https://fb.me/1XfMikPOlT6b7B1",
-   "carte": "c5"
-  },
-  {
-   "id": "120250844790840518",
-   "concept": "Citation minimiser les symptômes 2",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Ce n’est pas parce qu’on s’y habitue que c’est normal. Découvrez si vos symptômes pourraient être liés à l’apnée du sommeil en réservant une téléconsultation sans frais ni engagement.",
-   "depuis": "2026-10-05",
-   "image": "images/3e7639f7afd20a106f932eedf8e3f0ce.jpg",
-   "mini": "images/min/3e7639f7afd20a106f932eedf8e3f0ce.jpg",
-   "lien": "https://fb.me/1UOZNR3SyqCfGdY",
-   "carte": "c32"
-  },
-  {
-   "id": "120250844791750518",
-   "concept": "Citation pourquoi ai-je attendu 05",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Combien de matins difficiles, de journées de fatigue et de nuits entrecoupées auriez-vous pu éviter? Il n’est pas trop tard pour agir. Réservez votre téléconsultation sans frais dès aujourd’hui.",
-   "depuis": "2026-10-05",
-   "image": "images/b17f6bcd8072614186237853174e8ada.jpg",
-   "mini": "images/min/b17f6bcd8072614186237853174e8ada.jpg",
-   "lien": "https://fb.me/2eQQD1J7gV2wagN",
-   "carte": "c33"
-  },
-  {
-   "id": "120250844787270518",
-   "concept": "Citation Camille 1",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "L’apnée du sommeil peut affecter bien plus que vos nuits. Faites le premier pas pour mieux comprendre votre sommeil en consultant un inhalothérapeute sans frais.",
-   "depuis": "2026-10-05",
-   "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
-   "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
-   "lien": "https://fb.me/2cUwddbB4SsIBWt",
-   "carte": "c37"
-  },
-  {
-   "id": "120250844793240518",
-   "concept": "Consultation BOF",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
-   "depuis": "2026-10-05",
-   "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
-   "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
-   "lien": "https://fb.me/1VQwuD20W9UQNaK",
-   "carte": "c35"
+   "carte": "c16"
   },
   {
    "id": "120250844794850518",
@@ -1317,128 +1369,8 @@
    "depuis": "2026-10-05",
    "image": "images/ae1b79c846b66c1765661ec55b29231b.jpg",
    "mini": "images/min/ae1b79c846b66c1765661ec55b29231b.jpg",
-   "lien": "https://fb.me/24QUkDEfU2jhGRX",
-   "carte": "c41"
-  },
-  {
-   "id": "120250844760790518",
-   "concept": "Différence Équilibre AP - V3C",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Votre solution sommeil",
-   "texte": "Une approche simplifiée pour traiter l'apnée du sommeil: diagnostic rapide, accompagnement complet et solutions adaptées à vos besoins. Débutez par une consultation sans frais.",
-   "depuis": "2026-10-05",
-   "image": "images/1609140186828488.jpg",
-   "mini": "images/min/1609140186828488.jpg",
-   "lien": "https://fb.me/2nKK7RwPaCrS9lI",
-   "duree": 22,
-   "video": "videos/1609140186828488.mp4",
-   "carte": "c3"
-  },
-  {
-   "id": "120250844759220518",
-   "concept": "Patients accompagnés",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Consultation sans frais",
-   "texte": "Fatigue ? Ronflements ? Vous n’êtes pas seul ! Laissez-nous vous aider à retrouver un sommeil réparateur.",
-   "depuis": "2026-10-05",
-   "image": "images/1283192310539481.jpg",
-   "mini": "images/min/1283192310539481.jpg",
-   "lien": "https://fb.me/24V8rFZ7YJYPZjg",
-   "duree": 10,
-   "video": "videos/1283192310539481.mp4",
-   "carte": "c6"
-  },
-  {
-   "id": "120250844770400518",
-   "concept": "SleepImage video",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Vous pensez faire de l'apnée du sommeil? Faites le premier pas vers un diagnostic en prenant rendez-vous pour une téléconsultation initiale sans frais.",
-   "depuis": "2026-10-05",
-   "image": "images/1063067233214631.jpg",
-   "mini": "images/min/1063067233214631.jpg",
-   "lien": "https://fb.me/2lDenyiwPu8CI09",
-   "duree": 11,
-   "video": "videos/1063067233214631.mp4",
-   "carte": "c2"
-  },
-  {
-   "id": "120250844773870518",
-   "concept": "Méconnaissance Apnée B",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Ronflements, fatigue au réveil, somnolence durant la journée? 😴 Ne laissez pas ces symptômes affecter votre quotidien. Commencez par une téléconsultation gratuite et sans engagement avec notre équipe.",
-   "depuis": "2026-10-05",
-   "image": "images/b4e8ed1f25b167b5c39c991c6c610bf4.jpg",
-   "mini": "images/min/b4e8ed1f25b167b5c39c991c6c610bf4.jpg",
-   "lien": "https://fb.me/22JVUw8FJ4hyFQ0",
-   "carte": "c44"
-  },
-  {
-   "id": "120250844761480518",
-   "concept": "SleepImage video CTA Decouvrez",
-   "section": "AP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Faites le premier pas",
-   "texte": "Pas besoin de dormir en laboratoire pour réaliser un test de dépistage d'apnée du sommeil. Avec la bague SleepImage, c'est simple, confortable et rapide.",
-   "depuis": "2026-10-05",
-   "image": "images/2068491807109808.jpg",
-   "mini": "images/min/2068491807109808.jpg",
-   "lien": "https://fb.me/26YgXK1F5wmDPl6",
-   "duree": 11,
-   "video": "videos/2068491807109808.mp4",
-   "carte": "c45"
-  },
-  {
-   "id": "120250844757630518",
-   "concept": "Symptôme fatigue constante",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Vous manquez d'énergie au quotidien? Une fatigue persistante peut parfois être liée à l'apnée du sommeil. Réservez une consultation sans frais ni engagement pour y voir plus clair.",
-   "depuis": "2026-10-05",
-   "image": "images/44e4321db6b013bc20c834b1ce4705c2.jpg",
-   "mini": "images/min/44e4321db6b013bc20c834b1ce4705c2.jpg",
-   "lien": "https://fb.me/1WqCgCZEXLpvyaT",
-   "carte": "c46"
-  },
-  {
-   "id": "120250844784010518",
-   "concept": "Étoiles",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Consultation sans frais",
-   "texte": "Obtenez un rendez-vous pour un diagnostic en apnée du sommeil. Équilibre est seul au Québec à créditer le montant de l’examen de 350$ à l’achat d’un appareil.",
-   "depuis": "2026-10-05",
-   "image": "images/523086481-24256015090682193-5888345527308327439-n.jpg",
-   "mini": "images/min/523086481-24256015090682193-5888345527308327439-n.jpg",
-   "lien": "https://fb.me/2dJqU2cgDR3NOYz",
-   "carte": "c48"
-  },
-  {
-   "id": "120250844776070518",
-   "concept": "Citation rapidité du dépistage",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Retrouver un sommeil réparateur est souvent plus rapide que vous le croyez. Faites le premier pas vers une meilleure qualité de vie avec une téléconsultation sans frais ni engagement.",
-   "depuis": "2026-10-05",
-   "image": "images/59c79abc4b3de05993b532ad986c460a.jpg",
-   "mini": "images/min/59c79abc4b3de05993b532ad986c460a.jpg",
-   "lien": "https://fb.me/1YAoXO6Ks28H8Fb",
-   "carte": "c49"
+   "lien": "https://fb.me/1Y2vUHNN4a8rT1e",
+   "carte": "c17"
   },
   {
    "id": "120250844762430518",
@@ -1451,64 +1383,8 @@
    "depuis": "2026-10-05",
    "image": "images/f22d88c95c01f5cfbdd76ca3f3d8141c.jpg",
    "mini": "images/min/f22d88c95c01f5cfbdd76ca3f3d8141c.jpg",
-   "lien": "https://fb.me/23w2nADpqyxa23s",
-   "carte": "c50"
-  },
-  {
-   "id": "120250844785700518",
-   "concept": "Citation rapidité du dépistage",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Retrouver un sommeil réparateur est souvent plus rapide que vous le croyez. Faites le premier pas vers une meilleure qualité de vie avec une téléconsultation sans frais ni engagement.",
-   "depuis": "2026-10-05",
-   "image": "images/d5fe63cf69317c247ac844e0c8064926.jpg",
-   "mini": "images/min/d5fe63cf69317c247ac844e0c8064926.jpg",
-   "lien": "https://fb.me/2hIZKfr2LGz0JoL",
-   "carte": "c51"
-  },
-  {
-   "id": "120250844765750518",
-   "concept": "Sommeil réparateur",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Téléconsultation sans frais",
-   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
-   "depuis": "2026-10-05",
-   "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
-   "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
-   "lien": "https://fb.me/2lbO19ca9fBgaLr",
-   "carte": "c25"
-  },
-  {
-   "id": "120250844767470518",
-   "concept": "Comparaison prix",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Inhalothérapeutes certifiés",
-   "texte": "Obtenez-en plus, pour moins ! Profitez d’un traitement CPAP complet avec appareil Philips, accessoires, suivis personnalisés et garantie de 5 ans.",
-   "depuis": "2026-10-05",
-   "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
-   "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
-   "lien": "https://fb.me/1XUJke3lnKu5sRn",
-   "carte": "c30"
-  },
-  {
-   "id": "120250844798450518",
-   "concept": "Pré-examen",
-   "section": "AP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Pré-examen gratuit",
-   "texte": "Fatigue persistante? Ronflements? Ça pourrait être l’apnée du sommeil. Obtenez rapidement un pré-examen sans frais, ni engagement.",
-   "depuis": "2026-10-05",
-   "image": "images/502909452-23899733072977065-3036609029007139835-n.jpg",
-   "mini": "images/min/502909452-23899733072977065-3036609029007139835-n.jpg",
-   "lien": "https://fb.me/2bmboS8iggZ03oV",
-   "carte": "c26"
+   "lien": "https://fb.me/2n12y8pxm3xnDq0",
+   "carte": "c18"
   },
   {
    "id": "120250844756730518",
@@ -1521,26 +1397,24 @@
    "depuis": "2026-10-05",
    "image": "images/827594759986017.jpg",
    "mini": "images/min/827594759986017.jpg",
-   "lien": "https://fb.me/21HfyX43Jbxy1wU",
+   "lien": "https://fb.me/1XYNVNsgRveuk8v",
    "duree": 11,
    "video": "videos/827594759986017.mp4",
-   "carte": "c53"
+   "carte": "c20"
   },
   {
-   "id": "120250844772030518",
-   "concept": "Hamac CTA Decouvrez",
+   "id": "120250844757630518",
+   "concept": "Symptôme fatigue constante",
    "section": "AP",
    "actif": true,
-   "format": "Vidéo",
+   "format": "Image",
    "titre": "Téléconsultation sans frais",
-   "texte": "Avant de faire chambre à part à cause de vos ronflements… Découvrez SleepImage: un test de dépistage à domicile réalisé à l’aide d’une simple bague à porter la nuit!",
+   "texte": "Vous manquez d'énergie au quotidien? Une fatigue persistante peut parfois être liée à l'apnée du sommeil. Réservez une consultation sans frais ni engagement pour y voir plus clair.",
    "depuis": "2026-10-05",
-   "image": "images/2304099803749000.jpg",
-   "mini": "images/min/2304099803749000.jpg",
-   "lien": "https://fb.me/2iEMISc3QLSxS3L",
-   "duree": 12,
-   "video": "videos/2304099803749000.mp4",
-   "carte": "c55"
+   "image": "images/44e4321db6b013bc20c834b1ce4705c2.jpg",
+   "mini": "images/min/44e4321db6b013bc20c834b1ce4705c2.jpg",
+   "lien": "https://fb.me/24YTCPF2waTce7b",
+   "carte": "c21"
   },
   {
    "id": "120250844730510518",
@@ -1553,10 +1427,136 @@
    "depuis": "2026-10-05",
    "image": "images/4611527485838054.jpg",
    "mini": "images/min/4611527485838054.jpg",
-   "lien": "https://fb.me/1XFTSh7fdq3Kl04",
+   "lien": "https://fb.me/2tQA6tafrGNqY7l",
    "duree": 12,
    "video": "videos/4611527485838054.mp4",
-   "carte": "c56"
+   "carte": "c22"
+  },
+  {
+   "id": "120250844790840518",
+   "concept": "Citation minimiser les symptômes 2",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Ce n’est pas parce qu’on s’y habitue que c’est normal. Découvrez si vos symptômes pourraient être liés à l’apnée du sommeil en réservant une téléconsultation sans frais ni engagement.",
+   "depuis": "2026-10-05",
+   "image": "images/3e7639f7afd20a106f932eedf8e3f0ce.jpg",
+   "mini": "images/min/3e7639f7afd20a106f932eedf8e3f0ce.jpg",
+   "lien": "https://fb.me/2tRxivNchDMABkO",
+   "carte": "c25"
+  },
+  {
+   "id": "120250844798450518",
+   "concept": "Pré-examen",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Pré-examen gratuit",
+   "texte": "Fatigue persistante? Ronflements? Ça pourrait être l’apnée du sommeil. Obtenez rapidement un pré-examen sans frais, ni engagement.",
+   "depuis": "2026-10-05",
+   "image": "images/502909452-23899733072977065-3036609029007139835-n.jpg",
+   "mini": "images/min/502909452-23899733072977065-3036609029007139835-n.jpg",
+   "lien": "https://fb.me/2bZTNtcAHfUao3g",
+   "carte": "c26"
+  },
+  {
+   "id": "120250844763420518",
+   "concept": "Sleep Image générique",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Consultation sans frais",
+   "texte": "Dépistage de l’apnée du sommeil simple et confortable à domicile. Consultation sans frais avec un inhalothérapeute certifié.",
+   "depuis": "2026-10-05",
+   "image": "images/9ac923a7db55600b0ba11880073a9ecf.jpg",
+   "mini": "images/min/9ac923a7db55600b0ba11880073a9ecf.jpg",
+   "lien": "https://fb.me/qABgDUDv5A7GKtS",
+   "carte": "c27"
+  },
+  {
+   "id": "120250844765750518",
+   "concept": "Sommeil réparateur",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
+   "depuis": "2026-10-05",
+   "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
+   "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
+   "lien": "https://fb.me/1Sqn4vDCCG3PRIB",
+   "carte": "c28"
+  },
+  {
+   "id": "120250844767470518",
+   "concept": "Comparaison prix",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Inhalothérapeutes certifiés",
+   "texte": "Obtenez-en plus, pour moins ! Profitez d’un traitement CPAP complet avec appareil Philips, accessoires, suivis personnalisés et garantie de 5 ans.",
+   "depuis": "2026-10-05",
+   "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
+   "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
+   "lien": "https://fb.me/2e3RPIrCG1Onq5J",
+   "carte": "c29"
+  },
+  {
+   "id": "120250844793240518",
+   "concept": "Consultation BOF",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Téléconsultation sans frais",
+   "texte": "Et si la solution commençait par un simple appel? Réservez votre téléconsultation gratuite en apnée du sommeil avec un inhalothérapeute. Sans frais, sans engagement, et entièrement à distance.📞",
+   "depuis": "2026-10-05",
+   "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
+   "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
+   "lien": "https://fb.me/1XpcYiu6rby25fW",
+   "carte": "c31"
+  },
+  {
+   "id": "120250844784010518",
+   "concept": "Étoiles",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Consultation sans frais",
+   "texte": "Obtenez un rendez-vous pour un diagnostic en apnée du sommeil. Équilibre est seul au Québec à créditer le montant de l’examen de 350$ à l’achat d’un appareil.",
+   "depuis": "2026-10-05",
+   "image": "images/523086481-24256015090682193-5888345527308327439-n.jpg",
+   "mini": "images/min/523086481-24256015090682193-5888345527308327439-n.jpg",
+   "lien": "https://fb.me/1XArXtoXVZxFwAy",
+   "carte": "c32"
+  },
+  {
+   "id": "120250844782920518",
+   "concept": "SleepImage image B",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Faites le premier pas",
+   "texte": "Et si votre test de dépistage ressemblait presque à une nuit comme les autres? Découvrez le dépistage à domicile avec la bague SleepImage.",
+   "depuis": "2026-10-05",
+   "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
+   "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
+   "lien": "https://fb.me/1X9EU6U1GlwTFUX",
+   "carte": "c30"
+  },
+  {
+   "id": "120250844788380518",
+   "concept": "Apnée sommeil",
+   "section": "AP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Consultation sans frais",
+   "texte": "Fatigue, baisse d'énergie, somnolence, perte de mémoire ? Et si c'était l'apnée du sommeil ?\n\nObtenez un rendez-vous rapidement avec nos inhalothérapeutes pour réaliser un examen diagnostique en apnée du sommeil. \n\nÉquilibre est la seule clinique au Québec à créditer le montant total de 350$ de l’examen à l’achat d’un appareil CPAP ou BiPAP.",
+   "depuis": "2026-10-05",
+   "image": "images/567135527-25042786932024365-3651668012930459873-n.jpg",
+   "mini": "images/min/567135527-25042786932024365-3651668012930459873-n.jpg",
+   "lien": "https://fb.me/2dp9oHAAGXRULB1",
+   "carte": "c33"
   },
   {
    "id": "120250641497140518",
@@ -1572,7 +1572,7 @@
    "lien": "https://fb.me/24QWvIICyXzjpPp",
    "duree": 11,
    "video": "videos/2068491807109808.mp4",
-   "carte": "c45"
+   "carte": "c8"
   },
   {
    "id": "120250641500570518",
@@ -1588,7 +1588,7 @@
    "lien": "https://fb.me/z1g10SjaDoFCqt6",
    "duree": 11,
    "video": "videos/2068491807109808.mp4",
-   "carte": "c45"
+   "carte": "c8"
   },
   {
    "id": "120250641504540518",
@@ -1604,7 +1604,7 @@
    "lien": "https://fb.me/28ygiORPoRTe0XK",
    "duree": 11,
    "video": "videos/2068491807109808.mp4",
-   "carte": "c45"
+   "carte": "c8"
   },
   {
    "id": "120250641508560518",
@@ -1618,7 +1618,7 @@
    "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
    "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
    "lien": "https://fb.me/1VP8Q0qnlJt90IA",
-   "carte": "c28"
+   "carte": "c11"
   },
   {
    "id": "120250641510470518",
@@ -1632,7 +1632,7 @@
    "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
    "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
    "lien": "https://fb.me/2l3C6mEXiFd3Nm0",
-   "carte": "c28"
+   "carte": "c11"
   },
   {
    "id": "120250641514380518",
@@ -1646,7 +1646,7 @@
    "image": "images/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
    "mini": "images/min/fd5e5ca1d6ef6d76ff10ecca4b545c23.jpg",
    "lien": "https://fb.me/2aN0UDBBHYIT6CK",
-   "carte": "c28"
+   "carte": "c11"
   },
   {
    "id": "120250641522680518",
@@ -1662,7 +1662,7 @@
    "lien": "https://fb.me/2ob82OpFEVEmBaY",
    "duree": 12,
    "video": "videos/4611527485838054.mp4",
-   "carte": "c56"
+   "carte": "c22"
   },
   {
    "id": "120250641528970518",
@@ -1678,7 +1678,7 @@
    "lien": "https://fb.me/1TH3Sreinsl2P8u",
    "duree": 12,
    "video": "videos/4611527485838054.mp4",
-   "carte": "c56"
+   "carte": "c22"
   },
   {
    "id": "120250641533910518",
@@ -1694,7 +1694,7 @@
    "lien": "https://fb.me/1RvjzcNJXF6tWtO",
    "duree": 12,
    "video": "videos/4611527485838054.mp4",
-   "carte": "c56"
+   "carte": "c22"
   },
   {
    "id": "120250641537190518",
@@ -1710,7 +1710,7 @@
    "lien": "https://fb.me/25VfSYClnULngf7",
    "duree": 12,
    "video": "videos/2304099803749000.mp4",
-   "carte": "c55"
+   "carte": "c10"
   },
   {
    "id": "120250641539150518",
@@ -1726,7 +1726,7 @@
    "lien": "https://fb.me/27r6ET63Zii6sP1",
    "duree": 12,
    "video": "videos/2304099803749000.mp4",
-   "carte": "c55"
+   "carte": "c10"
   },
   {
    "id": "120250641540580518",
@@ -1742,7 +1742,7 @@
    "lien": "https://fb.me/2cg9t6lhMe5kbAZ",
    "duree": 12,
    "video": "videos/2304099803749000.mp4",
-   "carte": "c55"
+   "carte": "c10"
   },
   {
    "id": "120250558415750518",
@@ -1756,7 +1756,7 @@
    "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
    "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
    "lien": "https://fb.me/23lA2oGSa8Bvgle",
-   "carte": "c37"
+   "carte": "c4"
   },
   {
    "id": "120250558415950518",
@@ -1770,7 +1770,7 @@
    "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
    "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
    "lien": "https://fb.me/30sZbV8rcWmltXX",
-   "carte": "c37"
+   "carte": "c4"
   },
   {
    "id": "120250558416550518",
@@ -1784,7 +1784,7 @@
    "image": "images/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
    "mini": "images/min/627e1e4fa45523cf7c18b96d4f2f9342.jpg",
    "lien": "https://fb.me/1Wyfo7pJjuA50VC",
-   "carte": "c37"
+   "carte": "c4"
   },
   {
    "id": "120250558419770518",
@@ -1798,7 +1798,7 @@
    "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
    "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
    "lien": "https://fb.me/2nisJpm2JuBT3Q2",
-   "carte": "c35"
+   "carte": "c31"
   },
   {
    "id": "120250558420090518",
@@ -1812,7 +1812,7 @@
    "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
    "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
    "lien": "https://fb.me/2nh7xgruSydJr76",
-   "carte": "c35"
+   "carte": "c31"
   },
   {
    "id": "120250558420710518",
@@ -1826,7 +1826,7 @@
    "image": "images/0579f153f6de1a84bc72cbd25aab1b63.jpg",
    "mini": "images/min/0579f153f6de1a84bc72cbd25aab1b63.jpg",
    "lien": "https://fb.me/1XAHjDpeReHiZOm",
-   "carte": "c35"
+   "carte": "c31"
   },
   {
    "id": "120250558421870518",
@@ -1930,7 +1930,7 @@
    "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
    "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
    "lien": "https://fb.me/2nefeTb3rjsCMwZ",
-   "carte": "c31"
+   "carte": "c30"
   },
   {
    "id": "120250558432990518",
@@ -1944,7 +1944,7 @@
    "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
    "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
    "lien": "https://fb.me/2csB2U4nEuOd8Ud",
-   "carte": "c31"
+   "carte": "c30"
   },
   {
    "id": "120250558433520518",
@@ -1958,7 +1958,7 @@
    "image": "images/a0a65ee150ef04e99c077989ccffd0dc.jpg",
    "mini": "images/min/a0a65ee150ef04e99c077989ccffd0dc.jpg",
    "lien": "https://fb.me/2cyDmsMU4Agi7rq",
-   "carte": "c31"
+   "carte": "c30"
   },
   {
    "id": "120250410718250518",
@@ -1972,7 +1972,7 @@
    "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
    "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
    "lien": "https://fb.me/yZn9cFhxfjNjR51",
-   "carte": "c30"
+   "carte": "c29"
   },
   {
    "id": "120250410720660518",
@@ -1986,7 +1986,7 @@
    "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
    "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
    "lien": "https://fb.me/2fSbCdjWGBdMhFw",
-   "carte": "c25"
+   "carte": "c28"
   },
   {
    "id": "120250410721720518",
@@ -2076,7 +2076,7 @@
      "mini": "images/min/2b760fbc9395ddd986f87ff930521b81.jpg"
     }
    ],
-   "carte": "c1"
+   "carte": "c51"
   },
   {
    "id": "120250410727130518",
@@ -2092,7 +2092,7 @@
    "lien": "https://fb.me/1WOWlTNOI2V0VEX",
    "duree": 11,
    "video": "videos/827594759986017.mp4",
-   "carte": "c53"
+   "carte": "c20"
   },
   {
    "id": "120250410730940518",
@@ -2106,7 +2106,7 @@
    "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
    "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
    "lien": "https://fb.me/26WmgtTVwGTczDC",
-   "carte": "c30"
+   "carte": "c29"
   },
   {
    "id": "120250410733030518",
@@ -2120,7 +2120,7 @@
    "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
    "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
    "lien": "https://fb.me/28chQN9mYIpKrhd",
-   "carte": "c25"
+   "carte": "c28"
   },
   {
    "id": "120250410733700518",
@@ -2210,7 +2210,7 @@
      "mini": "images/min/2b760fbc9395ddd986f87ff930521b81.jpg"
     }
    ],
-   "carte": "c1"
+   "carte": "c51"
   },
   {
    "id": "120250410742170518",
@@ -2226,7 +2226,7 @@
    "lien": "https://fb.me/2AgauybsVmGPO7k",
    "duree": 11,
    "video": "videos/827594759986017.mp4",
-   "carte": "c53"
+   "carte": "c20"
   },
   {
    "id": "120249615900750518",
@@ -2282,7 +2282,7 @@
    "image": "images/00f0d3523a675663c723d55e33a66629.jpg",
    "mini": "images/min/00f0d3523a675663c723d55e33a66629.jpg",
    "lien": "https://fb.me/24JSmIB0DCKHyua",
-   "carte": "c25"
+   "carte": "c28"
   },
   {
    "id": "120249296783190518",
@@ -2296,7 +2296,7 @@
    "image": "images/b4e8ed1f25b167b5c39c991c6c610bf4.jpg",
    "mini": "images/min/b4e8ed1f25b167b5c39c991c6c610bf4.jpg",
    "lien": "https://fb.me/1VS8MGL8tIJtTwZ",
-   "carte": "c44"
+   "carte": "c3"
   },
   {
    "id": "120249297401860518",
@@ -2310,7 +2310,7 @@
    "image": "images/44e4321db6b013bc20c834b1ce4705c2.jpg",
    "mini": "images/min/44e4321db6b013bc20c834b1ce4705c2.jpg",
    "lien": "https://fb.me/2o0B8aw7gQzc3r1",
-   "carte": "c46"
+   "carte": "c21"
   },
   {
    "id": "120249297580300518",
@@ -2324,7 +2324,7 @@
    "image": "images/59c79abc4b3de05993b532ad986c460a.jpg",
    "mini": "images/min/59c79abc4b3de05993b532ad986c460a.jpg",
    "lien": "https://fb.me/1WTNoAuJKfrDENt",
-   "carte": "c49"
+   "carte": "c7"
   },
   {
    "id": "120249297636140518",
@@ -2338,7 +2338,7 @@
    "image": "images/d5fe63cf69317c247ac844e0c8064926.jpg",
    "mini": "images/min/d5fe63cf69317c247ac844e0c8064926.jpg",
    "lien": "https://fb.me/1XhmWdCmQCDtoH2",
-   "carte": "c51"
+   "carte": "c5"
   },
   {
    "id": "120249297636170518",
@@ -2366,7 +2366,7 @@
    "image": "images/3e7639f7afd20a106f932eedf8e3f0ce.jpg",
    "mini": "images/min/3e7639f7afd20a106f932eedf8e3f0ce.jpg",
    "lien": "https://fb.me/2BtCA9IqZJkT3UB",
-   "carte": "c32"
+   "carte": "c25"
   },
   {
    "id": "120249298029370518",
@@ -2394,7 +2394,7 @@
    "image": "images/b17f6bcd8072614186237853174e8ada.jpg",
    "mini": "images/min/b17f6bcd8072614186237853174e8ada.jpg",
    "lien": "https://fb.me/2hY1yFScavTsV9g",
-   "carte": "c33"
+   "carte": "c1"
   },
   {
    "id": "120249298229810518",
@@ -2408,7 +2408,7 @@
    "image": "images/f22d88c95c01f5cfbdd76ca3f3d8141c.jpg",
    "mini": "images/min/f22d88c95c01f5cfbdd76ca3f3d8141c.jpg",
    "lien": "https://fb.me/2bSeTapXrniqCNT",
-   "carte": "c50"
+   "carte": "c18"
   },
   {
    "id": "120249298331880518",
@@ -2448,7 +2448,7 @@
      "mini": "images/min/f22d88c95c01f5cfbdd76ca3f3d8141c.jpg"
     }
    ],
-   "carte": "c23"
+   "carte": "c16"
   },
   {
    "id": "120249298588220518",
@@ -2462,7 +2462,7 @@
    "image": "images/ae1b79c846b66c1765661ec55b29231b.jpg",
    "mini": "images/min/ae1b79c846b66c1765661ec55b29231b.jpg",
    "lien": "https://fb.me/2aUhgmsTWhn5GPH",
-   "carte": "c41"
+   "carte": "c17"
   },
   {
    "id": "120248863786370518",
@@ -2734,7 +2734,7 @@
      "mini": "images/min/2b760fbc9395ddd986f87ff930521b81.jpg"
     }
    ],
-   "carte": "c1"
+   "carte": "c51"
   },
   {
    "id": "120244042291590518",
@@ -2750,7 +2750,7 @@
    "lien": "https://fb.me/2n7bi1HlXsi9Jp5",
    "duree": 22,
    "video": "videos/1609140186828488.mp4",
-   "carte": "c3"
+   "carte": "c12"
   },
   {
    "id": "120244057326120518",
@@ -3060,7 +3060,7 @@
    "image": "images/567135527-25042786932024365-3651668012930459873-n.jpg",
    "mini": "images/min/567135527-25042786932024365-3651668012930459873-n.jpg",
    "lien": "https://fb.me/2bryP9MDUj6liae",
-   "carte": "c16"
+   "carte": "c33"
   },
   {
    "id": "120241027711700518",
@@ -3074,7 +3074,7 @@
    "image": "images/523086481-24256015090682193-5888345527308327439-n.jpg",
    "mini": "images/min/523086481-24256015090682193-5888345527308327439-n.jpg",
    "lien": "https://fb.me/28MRnc8q04NgT8o",
-   "carte": "c48"
+   "carte": "c32"
   },
   {
    "id": "120241027818180518",
@@ -3088,7 +3088,7 @@
    "image": "images/9ac923a7db55600b0ba11880073a9ecf.jpg",
    "mini": "images/min/9ac923a7db55600b0ba11880073a9ecf.jpg",
    "lien": "https://fb.me/1XFHUwiOZT7vNOS",
-   "carte": "c5"
+   "carte": "c27"
   },
   {
    "id": "120241027875930518",
@@ -3104,7 +3104,7 @@
    "lien": "https://fb.me/1XcqB8d88VVTma9",
    "duree": 11,
    "video": "videos/827594759986017.mp4",
-   "carte": "c53"
+   "carte": "c20"
   },
   {
    "id": "120241027969190518",
@@ -3134,7 +3134,7 @@
    "lien": "https://fb.me/qydJqQtbRSfiHA9",
    "duree": 10,
    "video": "videos/1283192310539481.mp4",
-   "carte": "c6"
+   "carte": "c13"
   },
   {
    "id": "120241028120600518",
@@ -3148,7 +3148,7 @@
    "image": "images/54f058a79999b2e14616b0bb3cfef1e9.jpg",
    "mini": "images/min/54f058a79999b2e14616b0bb3cfef1e9.jpg",
    "lien": "https://fb.me/274CBXMk3jVHZ1m",
-   "carte": "c30"
+   "carte": "c29"
   },
   {
    "id": "120238361961800518",
@@ -3267,20 +3267,6 @@
    "carte": "c69"
   },
   {
-   "id": "120251719022130518",
-   "concept": "Partir",
-   "section": "OP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Le bon moment, c’est maintenant",
-   "texte": "Même pendant les Fêtes, Équilibre est là! Découvrez nos services en orthèses plantaires et profitez d’une évaluation gratuite dès maintenant.",
-   "depuis": "2026-12-01",
-   "image": "images/80f465b88570060c75d9667ac02fa4ae.jpg",
-   "mini": "images/min/80f465b88570060c75d9667ac02fa4ae.jpg",
-   "lien": "https://fb.me/24xcJMID1AnxYZE",
-   "carte": "c13"
-  },
-  {
    "id": "120251719020970518",
    "concept": "Partir",
    "section": "OP",
@@ -3291,24 +3277,22 @@
    "depuis": "2026-12-01",
    "image": "images/80f465b88570060c75d9667ac02fa4ae.jpg",
    "mini": "images/min/80f465b88570060c75d9667ac02fa4ae.jpg",
-   "lien": "https://fb.me/24AH4R11rIL6wTQ",
-   "carte": "c13"
+   "lien": "https://fb.me/2qluu2c0LHy8pTG",
+   "carte": "c45"
   },
   {
-   "id": "120251602588910518",
-   "concept": "Science",
+   "id": "120251719022130518",
+   "concept": "Partir",
    "section": "OP",
    "actif": true,
-   "format": "Vidéo",
-   "titre": "Orthésistes certifiés",
-   "texte": "Le secret pour profiter des bienfaits des orthèses plantaires? Les porter! Deux paires pour 655 $, c'est deux fois plus pratique. Équilibre, c'est évident!",
-   "depuis": "2026-11-24",
-   "image": "images/1575085757678572.jpg",
-   "mini": "images/min/1575085757678572.jpg",
-   "lien": "https://fb.me/2nm42TiNRsWGCKl",
-   "duree": 14,
-   "video": "videos/1575085757678572.mp4",
-   "carte": "c15"
+   "format": "Image",
+   "titre": "Le bon moment, c’est maintenant",
+   "texte": "Même pendant les Fêtes, Équilibre est là! Découvrez nos services en orthèses plantaires et profitez d’une évaluation gratuite dès maintenant.",
+   "depuis": "2026-12-01",
+   "image": "images/80f465b88570060c75d9667ac02fa4ae.jpg",
+   "mini": "images/min/80f465b88570060c75d9667ac02fa4ae.jpg",
+   "lien": "https://fb.me/2c2GoEZWUv7diub",
+   "carte": "c45"
   },
   {
    "id": "120251602588370518",
@@ -3321,38 +3305,26 @@
    "depuis": "2026-11-24",
    "image": "images/1575085757678572.jpg",
    "mini": "images/min/1575085757678572.jpg",
-   "lien": "https://fb.me/z9PAIoeBqjiKKj3",
+   "lien": "https://fb.me/2mXt0taDei1rrpD",
    "duree": 14,
    "video": "videos/1575085757678572.mp4",
-   "carte": "c15"
+   "carte": "c38"
   },
   {
-   "id": "120251506469580518",
-   "concept": "Hallux",
+   "id": "120251602588910518",
+   "concept": "Science",
    "section": "OP",
    "actif": true,
-   "format": "Image",
-   "titre": "Faites place au confort",
-   "texte": "Le confort des pieds fait toute la différence! 👣 Découvrez les solutions offertes chez Équilibre grâce à une évaluation sans frais.",
-   "depuis": "2026-11-17",
-   "image": "images/3478dd7bea2eef6c6418514f355c7547.jpg",
-   "mini": "images/min/3478dd7bea2eef6c6418514f355c7547.jpg",
-   "lien": "https://fb.me/1W2xgaG2Mg65O8e",
-   "carte": "c17"
-  },
-  {
-   "id": "120251506470440518",
-   "concept": "Pediatrie Bricolage",
-   "section": "OP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Découvrez nos services pédiatriques",
-   "texte": "Des pieds en pleine croissance méritent une attention particulière! Profitez d'une évaluation biomécanique sans frais avec nos orthésistes.",
-   "depuis": "2026-11-17",
-   "image": "images/bfd67beec868f6d79ced11faa1fd03a0.jpg",
-   "mini": "images/min/bfd67beec868f6d79ced11faa1fd03a0.jpg",
-   "lien": "https://fb.me/27AoxO4DaBCtrGh",
-   "carte": "c18"
+   "format": "Vidéo",
+   "titre": "Orthésistes certifiés",
+   "texte": "Le secret pour profiter des bienfaits des orthèses plantaires? Les porter! Deux paires pour 655 $, c'est deux fois plus pratique. Équilibre, c'est évident!",
+   "depuis": "2026-11-24",
+   "image": "images/1575085757678572.jpg",
+   "mini": "images/min/1575085757678572.jpg",
+   "lien": "https://fb.me/1Zuoae8HgSt7tP6",
+   "duree": 14,
+   "video": "videos/1575085757678572.mp4",
+   "carte": "c38"
   },
   {
    "id": "120251506470350518",
@@ -3365,11 +3337,25 @@
    "depuis": "2026-11-17",
    "image": "images/bfd67beec868f6d79ced11faa1fd03a0.jpg",
    "mini": "images/min/bfd67beec868f6d79ced11faa1fd03a0.jpg",
-   "lien": "https://fb.me/1XQ2NkuNDLtFmLJ",
-   "carte": "c18"
+   "lien": "https://fb.me/2jix8gaI2WNHwvU",
+   "carte": "c34"
   },
   {
-   "id": "120251506470020518",
+   "id": "120251506470440518",
+   "concept": "Pediatrie Bricolage",
+   "section": "OP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Découvrez nos services pédiatriques",
+   "texte": "Des pieds en pleine croissance méritent une attention particulière! Profitez d'une évaluation biomécanique sans frais avec nos orthésistes.",
+   "depuis": "2026-11-17",
+   "image": "images/bfd67beec868f6d79ced11faa1fd03a0.jpg",
+   "mini": "images/min/bfd67beec868f6d79ced11faa1fd03a0.jpg",
+   "lien": "https://fb.me/2eNyJlrIft6Jd0C",
+   "carte": "c34"
+  },
+  {
+   "id": "120251506469580518",
    "concept": "Hallux",
    "section": "OP",
    "actif": true,
@@ -3379,8 +3365,8 @@
    "depuis": "2026-11-17",
    "image": "images/3478dd7bea2eef6c6418514f355c7547.jpg",
    "mini": "images/min/3478dd7bea2eef6c6418514f355c7547.jpg",
-   "lien": "https://fb.me/1XH8ifJ2MvaxzEN",
-   "carte": "c17"
+   "lien": "https://fb.me/qvUSWYklDWh4uHH",
+   "carte": "c48"
   },
   {
    "id": "120251506470890518",
@@ -3393,162 +3379,80 @@
    "depuis": "2026-11-17",
    "image": "images/bfd67beec868f6d79ced11faa1fd03a0.jpg",
    "mini": "images/min/bfd67beec868f6d79ced11faa1fd03a0.jpg",
-   "lien": "https://fb.me/1XWWIL9UNCGv9kS",
-   "carte": "c18"
+   "lien": "https://fb.me/1W6JgpkwxoUhGVD",
+   "carte": "c34"
   },
   {
-   "id": "120250862943840518",
-   "concept": "Pathologie Pied - C",
-   "section": "OP",
-   "actif": true,
-   "format": "Carrousel",
-   "titre": "Évaluation sans frais",
-   "texte": "Comprendre la cause de votre douleur est la première étape vers un meilleur confort. Ne laissez pas la douleur s'enraciner. Consultez gratuitement dès aujourd'hui.",
-   "depuis": "2026-10-06",
-   "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
-   "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg",
-   "lien": "https://fb.me/2tO4ba4zqkEAhve",
-   "cartes": [
-    {
-     "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
-     "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg"
-    },
-    {
-     "image": "images/a28f28557dcf6156e5708c51f9600030.jpg",
-     "mini": "images/min/a28f28557dcf6156e5708c51f9600030.jpg"
-    },
-    {
-     "image": "images/a272b349de5fcec17216162d59bd80dd.jpg",
-     "mini": "images/min/a272b349de5fcec17216162d59bd80dd.jpg"
-    },
-    {
-     "image": "images/30b45a71d88c063be1d26466b97f7c35.jpg",
-     "mini": "images/min/30b45a71d88c063be1d26466b97f7c35.jpg"
-    }
-   ],
-   "carte": "c19"
-  },
-  {
-   "id": "120250862964660518",
-   "concept": "Pathologie Pied - C",
-   "section": "OP",
-   "actif": true,
-   "format": "Carrousel",
-   "titre": "Évaluation sans frais",
-   "texte": "Comprendre la cause de votre douleur est la première étape vers un meilleur confort. Ne laissez pas la douleur s'enraciner. Consultez gratuitement dès aujourd'hui.",
-   "depuis": "2026-10-06",
-   "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
-   "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg",
-   "lien": "https://fb.me/25teXy1lDjIzjPf",
-   "cartes": [
-    {
-     "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
-     "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg"
-    },
-    {
-     "image": "images/a28f28557dcf6156e5708c51f9600030.jpg",
-     "mini": "images/min/a28f28557dcf6156e5708c51f9600030.jpg"
-    },
-    {
-     "image": "images/a272b349de5fcec17216162d59bd80dd.jpg",
-     "mini": "images/min/a272b349de5fcec17216162d59bd80dd.jpg"
-    },
-    {
-     "image": "images/30b45a71d88c063be1d26466b97f7c35.jpg",
-     "mini": "images/min/30b45a71d88c063be1d26466b97f7c35.jpg"
-    }
-   ],
-   "carte": "c19"
-  },
-  {
-   "id": "120250862942970518",
-   "concept": "Douleur au pied générique",
+   "id": "120251506470020518",
+   "concept": "Hallux",
    "section": "OP",
    "actif": true,
    "format": "Image",
-   "titre": "Évaluation sans frais",
-   "texte": "Douleur au pied? On peut vous aider! Évaluation gratuite avec un orthésiste certifié pour des orthèses sur mesure.",
-   "depuis": "2026-10-06",
-   "image": "images/586291720-25355060584110966-1442969064611968834-n.jpg",
-   "mini": "images/min/586291720-25355060584110966-1442969064611968834-n.jpg",
-   "lien": "https://fb.me/24Dvg61xyNz5vg4",
-   "carte": "c27"
+   "titre": "Faites place au confort",
+   "texte": "Le confort des pieds fait toute la différence! 👣 Découvrez les solutions offertes chez Équilibre grâce à une évaluation sans frais.",
+   "depuis": "2026-11-17",
+   "image": "images/3478dd7bea2eef6c6418514f355c7547.jpg",
+   "mini": "images/min/3478dd7bea2eef6c6418514f355c7547.jpg",
+   "lien": "https://fb.me/2c51u50UACPLulw",
+   "carte": "c48"
   },
   {
-   "id": "120250862936150518",
-   "concept": "Deux paires femmes A",
+   "id": "120250863003580518",
+   "concept": "Signes à surveiller valgus varus",
+   "section": "OP",
+   "actif": true,
+   "format": "Image",
+   "titre": "",
+   "texte": "Les orthèses plantaires peuvent aider vos enfants pendant toutes les phases de leur développement et corriger les problèmes d’alignement, de posture et d’équilibre.\n\nSi vous observez les signes suivants, il peut être intéressant de planifier une évaluation biomécanique avec un professionnel (sans frais chez Équilibre)!",
+   "depuis": "2026-10-06",
+   "image": "images/1b7cc137cb5c602abdc8c2f21db470db.jpg",
+   "mini": "images/min/1b7cc137cb5c602abdc8c2f21db470db.jpg",
+   "lien": "https://fb.me/1Yy3JikhNgHZYFe",
+   "carte": "c35"
+  },
+  {
+   "id": "120250863000870518",
+   "concept": "Pédiatrie octobre24",
+   "section": "OP",
+   "actif": true,
+   "format": "Image",
+   "titre": "",
+   "texte": "Les orthèses plantaires peuvent aider vos enfants pendant toutes les phases de leur développement et corriger les problèmes d’alignement, de posture et d’équilibre.\n\nFaites le premier pas en prenant rendez-vous en ligne pour une consultation sans frais avec l’un de nos orthésistes ! \n\n*Les orthésistes ne sont pas autorisés à émettre un diagnostic. Une ordonnance médicale est requise pour la fabrication de toute orthèse plantaire sur mesure.",
+   "depuis": "2026-10-06",
+   "image": "images/2671dd84cb60ebb539285b44eeb1a594.jpg",
+   "mini": "images/min/2671dd84cb60ebb539285b44eeb1a594.jpg",
+   "lien": "https://fb.me/qyGdGKwzZ408ePO",
+   "carte": "c36"
+  },
+  {
+   "id": "120250862970100518",
+   "concept": "Douleur anormale pied",
+   "section": "OP",
+   "actif": true,
+   "format": "Vidéo",
+   "titre": "Orthésistes certifiés",
+   "texte": "Vos pieds vous suivent toute la journée. N'attendez pas qu'ils deviennent une source de douleur constante. Évaluation sans frais chez Équilibre.",
+   "depuis": "2026-10-06",
+   "image": "images/1310473410703161.jpg",
+   "mini": "images/min/1310473410703161.jpg",
+   "lien": "https://fb.me/2iJHMiyE0UERk3Q",
+   "duree": 12,
+   "video": "videos/1310473410703161.mp4",
+   "carte": "c37"
+  },
+  {
+   "id": "120250862987770518",
+   "concept": "Offre avantageuse",
    "section": "OP",
    "actif": true,
    "format": "Image",
    "titre": "Orthésistes certifiés",
    "texte": "Évaluation sans frais. Zéro engagement. Prenez rendez-vous dès maintenant.",
    "depuis": "2026-10-06",
-   "image": "images/1c45df6826007f2c0733edbcc4461bb0.jpg",
-   "mini": "images/min/1c45df6826007f2c0733edbcc4461bb0.jpg",
-   "lien": "https://fb.me/28OW6nuK25p6D0T",
-   "carte": "c29"
-  },
-  {
-   "id": "120250862991630518",
-   "concept": "Nevrome Morton",
-   "section": "OP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Prenez rendez-vous en ligne",
-   "texte": "Les orthèses plantaires permettent de soulager diverses douleurs causées par des pathologies comme le Névrome de Morton. Elles peuvent améliorer votre posture et corriger des désalignements de votre corps.\n\nSaviez-vous qu'en plus, la plupart des compagnies d'assurances privées couvrent les orthèses plantaires en partie ou en totalité ? \n\n*Les orthésistes ne sont pas autorisés à émettre un diagnostic. Une ordonnance médicale est requise pour la fabrication de toute orthèse plantaire sur mesure.",
-   "depuis": "2026-10-06",
-   "image": "images/566852321-25033854169556694-7405584980491363944-n.jpg",
-   "mini": "images/min/566852321-25033854169556694-7405584980491363944-n.jpg",
-   "lien": "https://fb.me/1XU8ekwqf4Su7zW",
-   "carte": "c36"
-  },
-  {
-   "id": "120250862942020518",
-   "concept": "Douleur generale",
-   "section": "OP",
-   "actif": true,
-   "format": "Carrousel",
-   "titre": "Évaluation sans frais",
-   "texte": "Prendre soin de vos pieds, c’est aussi prendre soin de votre mobilité. Découvrez les solutions adaptées à votre situation. Nos évaluations sont toujours sans frais.",
-   "depuis": "2026-10-06",
-   "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
-   "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg",
-   "lien": "https://fb.me/2nGpZ6PujbJSUtv",
-   "cartes": [
-    {
-     "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
-     "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg"
-    },
-    {
-     "image": "images/e16de7e22ba99a7f30cf94dea0ada375.jpg",
-     "mini": "images/min/e16de7e22ba99a7f30cf94dea0ada375.jpg"
-    }
-   ],
-   "carte": "c38"
-  },
-  {
-   "id": "120250862962820518",
-   "concept": "Douleur generale",
-   "section": "OP",
-   "actif": true,
-   "format": "Carrousel",
-   "titre": "Évaluation sans frais",
-   "texte": "Prendre soin de vos pieds, c’est aussi prendre soin de votre mobilité. Découvrez les solutions adaptées à votre situation. Nos évaluations sont toujours sans frais.",
-   "depuis": "2026-10-06",
-   "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
-   "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg",
-   "lien": "https://fb.me/2bghzSX1PXduQwd",
-   "cartes": [
-    {
-     "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
-     "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg"
-    },
-    {
-     "image": "images/e16de7e22ba99a7f30cf94dea0ada375.jpg",
-     "mini": "images/min/e16de7e22ba99a7f30cf94dea0ada375.jpg"
-    }
-   ],
-   "carte": "c38"
+   "image": "images/cf415f56439f20f95f32b92ba29ac1b8.jpg",
+   "mini": "images/min/cf415f56439f20f95f32b92ba29ac1b8.jpg",
+   "lien": "https://fb.me/1UPyN3f22PmFlMD",
+   "carte": "c39"
   },
   {
    "id": "120250862984310518",
@@ -3561,36 +3465,24 @@
    "depuis": "2026-10-06",
    "image": "images/0a4d2444b8a1e01a28cfb8dccc239f47.jpg",
    "mini": "images/min/0a4d2444b8a1e01a28cfb8dccc239f47.jpg",
-   "lien": "https://fb.me/2bkbyLRn72u78sp",
+   "lien": "https://fb.me/2lraaR5Uip8VsUm",
    "carte": "c40"
   },
   {
-   "id": "120250862989830518",
-   "concept": "Douleur au pied générique",
+   "id": "120250862981880518",
+   "concept": "Pause Pieds",
    "section": "OP",
    "actif": true,
-   "format": "Image",
-   "titre": "Évaluation sans frais",
-   "texte": "Douleur au pied? On peut vous aider! Évaluation gratuite avec un orthésiste certifié pour des orthèses sur mesure.",
+   "format": "Vidéo",
+   "titre": "Orthésistes certifiés",
+   "texte": "Vos pieds vous envoient des signes. Il est temps de les écouter. Obtenez une évaluation sans frais avec un orthésiste certifié dès aujourd'hui.",
    "depuis": "2026-10-06",
-   "image": "images/586291720-25355060584110966-1442969064611968834-n.jpg",
-   "mini": "images/min/586291720-25355060584110966-1442969064611968834-n.jpg",
-   "lien": "https://fb.me/2djO1GzVWTVgGtR",
-   "carte": "c27"
-  },
-  {
-   "id": "120250862945750518",
-   "concept": "Fasciite plantaire",
-   "section": "OP",
-   "actif": true,
-   "format": "Image",
-   "titre": "Prenez rendez-vous en ligne",
-   "texte": "Les orthèses plantaires permettent de soulager diverses douleurs causées par des pathologies comme la fasciite plantaire. Elles peuvent améliorer votre posture et corriger des désalignements de votre corps.\n\nSaviez-vous qu'en plus, la plupart des compagnies d'assurances privées couvrent les orthèses plantaires en partie ou en totalité ? \n\n*Les orthésistes ne sont pas autorisés à émettre un diagnostic. Une ordonnance médicale est requise pour la fabrication de toute orthèse plantaire sur mesure.",
-   "depuis": "2026-10-06",
-   "image": "images/567245749-25520482830871000-4897464739811848855-n.jpg",
-   "mini": "images/min/567245749-25520482830871000-4897464739811848855-n.jpg",
-   "lien": "https://fb.me/2cGLxfi1dsdza2T",
-   "carte": "c42"
+   "image": "images/1734508424234473.jpg",
+   "mini": "images/min/1734508424234473.jpg",
+   "lien": "https://fb.me/2dmLC7k3U1E3Om1",
+   "duree": 10,
+   "video": "videos/1734508424234473.mp4",
+   "carte": "c41"
   },
   {
    "id": "120250862963550518",
@@ -3603,7 +3495,21 @@
    "depuis": "2026-10-06",
    "image": "images/b279d7f06990916dadc1379a28749c6d.jpg",
    "mini": "images/min/b279d7f06990916dadc1379a28749c6d.jpg",
-   "lien": "https://fb.me/qAEYE9GjiCX5LaJ",
+   "lien": "https://fb.me/2liGdOFMB00Zkwv",
+   "carte": "c42"
+  },
+  {
+   "id": "120250862991630518",
+   "concept": "Nevrome Morton",
+   "section": "OP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Prenez rendez-vous en ligne",
+   "texte": "Les orthèses plantaires permettent de soulager diverses douleurs causées par des pathologies comme le Névrome de Morton. Elles peuvent améliorer votre posture et corriger des désalignements de votre corps.\n\nSaviez-vous qu'en plus, la plupart des compagnies d'assurances privées couvrent les orthèses plantaires en partie ou en totalité ? \n\n*Les orthésistes ne sont pas autorisés à émettre un diagnostic. Une ordonnance médicale est requise pour la fabrication de toute orthèse plantaire sur mesure.",
+   "depuis": "2026-10-06",
+   "image": "images/566852321-25033854169556694-7405584980491363944-n.jpg",
+   "mini": "images/min/566852321-25033854169556694-7405584980491363944-n.jpg",
+   "lien": "https://fb.me/27f5nLRwfuukAo1",
    "carte": "c43"
   },
   {
@@ -3617,8 +3523,78 @@
    "depuis": "2026-10-06",
    "image": "images/1c45df6826007f2c0733edbcc4461bb0.jpg",
    "mini": "images/min/1c45df6826007f2c0733edbcc4461bb0.jpg",
-   "lien": "https://fb.me/1XRqgcmFl61DpTk",
-   "carte": "c29"
+   "lien": "https://fb.me/2a7O3YImN2ZYPss",
+   "carte": "c44"
+  },
+  {
+   "id": "120250862989830518",
+   "concept": "Douleur au pied générique",
+   "section": "OP",
+   "actif": true,
+   "format": "Image",
+   "titre": "Évaluation sans frais",
+   "texte": "Douleur au pied? On peut vous aider! Évaluation gratuite avec un orthésiste certifié pour des orthèses sur mesure.",
+   "depuis": "2026-10-06",
+   "image": "images/586291720-25355060584110966-1442969064611968834-n.jpg",
+   "mini": "images/min/586291720-25355060584110966-1442969064611968834-n.jpg",
+   "lien": "https://fb.me/2gYZOos2AtVp9OB",
+   "carte": "c46"
+  },
+  {
+   "id": "120250862964660518",
+   "concept": "Pathologie Pied - C",
+   "section": "OP",
+   "actif": true,
+   "format": "Carrousel",
+   "titre": "Évaluation sans frais",
+   "texte": "Comprendre la cause de votre douleur est la première étape vers un meilleur confort. Ne laissez pas la douleur s'enraciner. Consultez gratuitement dès aujourd'hui.",
+   "depuis": "2026-10-06",
+   "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
+   "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg",
+   "lien": "https://fb.me/1WjiLG6RoPK3Emi",
+   "cartes": [
+    {
+     "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
+     "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg"
+    },
+    {
+     "image": "images/a28f28557dcf6156e5708c51f9600030.jpg",
+     "mini": "images/min/a28f28557dcf6156e5708c51f9600030.jpg"
+    },
+    {
+     "image": "images/a272b349de5fcec17216162d59bd80dd.jpg",
+     "mini": "images/min/a272b349de5fcec17216162d59bd80dd.jpg"
+    },
+    {
+     "image": "images/30b45a71d88c063be1d26466b97f7c35.jpg",
+     "mini": "images/min/30b45a71d88c063be1d26466b97f7c35.jpg"
+    }
+   ],
+   "carte": "c47"
+  },
+  {
+   "id": "120250862962820518",
+   "concept": "Douleur generale",
+   "section": "OP",
+   "actif": true,
+   "format": "Carrousel",
+   "titre": "Évaluation sans frais",
+   "texte": "Prendre soin de vos pieds, c’est aussi prendre soin de votre mobilité. Découvrez les solutions adaptées à votre situation. Nos évaluations sont toujours sans frais.",
+   "depuis": "2026-10-06",
+   "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
+   "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg",
+   "lien": "https://fb.me/28ypteBF4M8jxvB",
+   "cartes": [
+    {
+     "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
+     "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg"
+    },
+    {
+     "image": "images/e16de7e22ba99a7f30cf94dea0ada375.jpg",
+     "mini": "images/min/e16de7e22ba99a7f30cf94dea0ada375.jpg"
+    }
+   ],
+   "carte": "c49"
   },
   {
    "id": "120250862988900518",
@@ -3631,54 +3607,22 @@
    "depuis": "2026-10-06",
    "image": "images/567245749-25520482830871000-4897464739811848855-n.jpg",
    "mini": "images/min/567245749-25520482830871000-4897464739811848855-n.jpg",
-   "lien": "https://fb.me/2uh4JIhPtnvnE5e",
-   "carte": "c42"
+   "lien": "https://fb.me/1XrdNYKiviHJOjw",
+   "carte": "c50"
   },
   {
-   "id": "120250862987770518",
-   "concept": "Offre avantageuse",
+   "id": "120250862936150518",
+   "concept": "Deux paires femmes A",
    "section": "OP",
    "actif": true,
    "format": "Image",
    "titre": "Orthésistes certifiés",
    "texte": "Évaluation sans frais. Zéro engagement. Prenez rendez-vous dès maintenant.",
    "depuis": "2026-10-06",
-   "image": "images/cf415f56439f20f95f32b92ba29ac1b8.jpg",
-   "mini": "images/min/cf415f56439f20f95f32b92ba29ac1b8.jpg",
-   "lien": "https://fb.me/1XxcPk4rLMVuPmI",
-   "carte": "c47"
-  },
-  {
-   "id": "120250862970100518",
-   "concept": "Douleur anormale pied",
-   "section": "OP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Orthésistes certifiés",
-   "texte": "Vos pieds vous suivent toute la journée. N'attendez pas qu'ils deviennent une source de douleur constante. Évaluation sans frais chez Équilibre.",
-   "depuis": "2026-10-06",
-   "image": "images/1310473410703161.jpg",
-   "mini": "images/min/1310473410703161.jpg",
-   "lien": "https://fb.me/25s4S6WwCD6Ytmc",
-   "duree": 12,
-   "video": "videos/1310473410703161.mp4",
-   "carte": "c52"
-  },
-  {
-   "id": "120250862981880518",
-   "concept": "Pause Pieds",
-   "section": "OP",
-   "actif": true,
-   "format": "Vidéo",
-   "titre": "Orthésistes certifiés",
-   "texte": "Vos pieds vous envoient des signes. Il est temps de les écouter. Obtenez une évaluation sans frais avec un orthésiste certifié dès aujourd'hui.",
-   "depuis": "2026-10-06",
-   "image": "images/1734508424234473.jpg",
-   "mini": "images/min/1734508424234473.jpg",
-   "lien": "https://fb.me/28897SXGnwYEl7Y",
-   "duree": 10,
-   "video": "videos/1734508424234473.mp4",
-   "carte": "c54"
+   "image": "images/1c45df6826007f2c0733edbcc4461bb0.jpg",
+   "mini": "images/min/1c45df6826007f2c0733edbcc4461bb0.jpg",
+   "lien": "https://fb.me/2EoKoTnBmAvg8dA",
+   "carte": "c44"
   },
   {
    "id": "120250862934830518",
@@ -3691,38 +3635,94 @@
    "depuis": "2026-10-06",
    "image": "images/1649154613452068.jpg",
    "mini": "images/min/1649154613452068.jpg",
-   "lien": "https://fb.me/1Vfdk5DR6jySWof",
+   "lien": "https://fb.me/1YadonikINetpwP",
    "duree": 10,
    "video": "videos/1649154613452068.mp4",
-   "carte": "c54"
+   "carte": "c41"
   },
   {
-   "id": "120250863003580518",
-   "concept": "Signes à surveiller valgus varus",
+   "id": "120250862942020518",
+   "concept": "Douleur generale",
+   "section": "OP",
+   "actif": true,
+   "format": "Carrousel",
+   "titre": "Évaluation sans frais",
+   "texte": "Prendre soin de vos pieds, c’est aussi prendre soin de votre mobilité. Découvrez les solutions adaptées à votre situation. Nos évaluations sont toujours sans frais.",
+   "depuis": "2026-10-06",
+   "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
+   "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg",
+   "lien": "https://fb.me/2mPyOD2G34BYP48",
+   "cartes": [
+    {
+     "image": "images/77183bf15adba82aae018df5edd2ed77.jpg",
+     "mini": "images/min/77183bf15adba82aae018df5edd2ed77.jpg"
+    },
+    {
+     "image": "images/e16de7e22ba99a7f30cf94dea0ada375.jpg",
+     "mini": "images/min/e16de7e22ba99a7f30cf94dea0ada375.jpg"
+    }
+   ],
+   "carte": "c49"
+  },
+  {
+   "id": "120250862945750518",
+   "concept": "Fasciite plantaire",
    "section": "OP",
    "actif": true,
    "format": "Image",
-   "titre": "",
-   "texte": "Les orthèses plantaires peuvent aider vos enfants pendant toutes les phases de leur développement et corriger les problèmes d’alignement, de posture et d’équilibre.\n\nSi vous observez les signes suivants, il peut être intéressant de planifier une évaluation biomécanique avec un professionnel (sans frais chez Équilibre)!",
+   "titre": "Prenez rendez-vous en ligne",
+   "texte": "Les orthèses plantaires permettent de soulager diverses douleurs causées par des pathologies comme la fasciite plantaire. Elles peuvent améliorer votre posture et corriger des désalignements de votre corps.\n\nSaviez-vous qu'en plus, la plupart des compagnies d'assurances privées couvrent les orthèses plantaires en partie ou en totalité ? \n\n*Les orthésistes ne sont pas autorisés à émettre un diagnostic. Une ordonnance médicale est requise pour la fabrication de toute orthèse plantaire sur mesure.",
    "depuis": "2026-10-06",
-   "image": "images/1b7cc137cb5c602abdc8c2f21db470db.jpg",
-   "mini": "images/min/1b7cc137cb5c602abdc8c2f21db470db.jpg",
-   "lien": "https://fb.me/1SBKDzX1ckUBWHY",
-   "carte": "c57"
+   "image": "images/567245749-25520482830871000-4897464739811848855-n.jpg",
+   "mini": "images/min/567245749-25520482830871000-4897464739811848855-n.jpg",
+   "lien": "https://fb.me/1Vke59vSmjyDgbx",
+   "carte": "c50"
   },
   {
-   "id": "120250863000870518",
-   "concept": "Pédiatrie octobre24",
+   "id": "120250862942970518",
+   "concept": "Douleur au pied générique",
    "section": "OP",
    "actif": true,
    "format": "Image",
-   "titre": "",
-   "texte": "Les orthèses plantaires peuvent aider vos enfants pendant toutes les phases de leur développement et corriger les problèmes d’alignement, de posture et d’équilibre.\n\nFaites le premier pas en prenant rendez-vous en ligne pour une consultation sans frais avec l’un de nos orthésistes ! \n\n*Les orthésistes ne sont pas autorisés à émettre un diagnostic. Une ordonnance médicale est requise pour la fabrication de toute orthèse plantaire sur mesure.",
+   "titre": "Évaluation sans frais",
+   "texte": "Douleur au pied? On peut vous aider! Évaluation gratuite avec un orthésiste certifié pour des orthèses sur mesure.",
    "depuis": "2026-10-06",
-   "image": "images/2671dd84cb60ebb539285b44eeb1a594.jpg",
-   "mini": "images/min/2671dd84cb60ebb539285b44eeb1a594.jpg",
-   "lien": "https://fb.me/24E60zipII73dkA",
-   "carte": "c58"
+   "image": "images/586291720-25355060584110966-1442969064611968834-n.jpg",
+   "mini": "images/min/586291720-25355060584110966-1442969064611968834-n.jpg",
+   "lien": "https://fb.me/1UhIaXOjSBLDuuB",
+   "carte": "c46"
+  },
+  {
+   "id": "120250862943840518",
+   "concept": "Pathologie Pied - C",
+   "section": "OP",
+   "actif": true,
+   "format": "Carrousel",
+   "titre": "Évaluation sans frais",
+   "texte": "Comprendre la cause de votre douleur est la première étape vers un meilleur confort. Ne laissez pas la douleur s'enraciner. Consultez gratuitement dès aujourd'hui.",
+   "depuis": "2026-10-06",
+   "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
+   "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg",
+   "lien": "https://fb.me/qDGniGSapGv5wnr",
+   "cartes": [
+    {
+     "image": "images/4d03c5b4db6ec5e6c753985065beaa43.jpg",
+     "mini": "images/min/4d03c5b4db6ec5e6c753985065beaa43.jpg"
+    },
+    {
+     "image": "images/a28f28557dcf6156e5708c51f9600030.jpg",
+     "mini": "images/min/a28f28557dcf6156e5708c51f9600030.jpg"
+    },
+    {
+     "image": "images/a272b349de5fcec17216162d59bd80dd.jpg",
+     "mini": "images/min/a272b349de5fcec17216162d59bd80dd.jpg"
+    },
+    {
+     "image": "images/30b45a71d88c063be1d26466b97f7c35.jpg",
+     "mini": "images/min/30b45a71d88c063be1d26466b97f7c35.jpg"
+    }
+   ],
+   "carte": "c47"
   },
   {
    "id": "120250862952500518",
@@ -3735,7 +3735,7 @@
    "depuis": "2026-10-06",
    "image": "images/29cf754e9632b071d73da61ad0cc915f.jpg",
    "mini": "images/min/29cf754e9632b071d73da61ad0cc915f.jpg",
-   "lien": "https://fb.me/2CbDgzavcTs51w2",
+   "lien": "https://fb.me/2stNEeRYt9QK2Wu",
    "carte": "c65"
   },
   {
@@ -3749,7 +3749,7 @@
    "depuis": "2026-10-06",
    "image": "images/eeabebcf93b8b8989505a0ed47c63dc3.jpg",
    "mini": "images/min/eeabebcf93b8b8989505a0ed47c63dc3.jpg",
-   "lien": "https://fb.me/2bRRxbD9KcVETKp",
+   "lien": "https://fb.me/2dailNGhJUKlcU6",
    "carte": "c66"
   },
   {
@@ -3763,7 +3763,7 @@
    "depuis": "2026-10-06",
    "image": "images/9fbf38a182e4ac3a43eb360ce8d4c15a.jpg",
    "mini": "images/min/9fbf38a182e4ac3a43eb360ce8d4c15a.jpg",
-   "lien": "https://fb.me/28xpzrIYEUj39G9",
+   "lien": "https://fb.me/25ATLCuuCBTzY9X",
    "carte": "c67"
   },
   {
@@ -3777,7 +3777,7 @@
    "depuis": "2026-10-06",
    "image": "images/5da841e48b6332a6e6d95a2f8e38f087.jpg",
    "mini": "images/min/5da841e48b6332a6e6d95a2f8e38f087.jpg",
-   "lien": "https://fb.me/2tbHyFDfe73sXgR",
+   "lien": "https://fb.me/1UdRJ8nkLNaC7rg",
    "carte": "c68"
   },
   {
@@ -3958,7 +3958,7 @@
      "mini": "images/min/e16de7e22ba99a7f30cf94dea0ada375.jpg"
     }
    ],
-   "carte": "c38"
+   "carte": "c49"
   },
   {
    "id": "120250558415310518",
@@ -3982,7 +3982,7 @@
      "mini": "images/min/e16de7e22ba99a7f30cf94dea0ada375.jpg"
     }
    ],
-   "carte": "c38"
+   "carte": "c49"
   },
   {
    "id": "120250410746030518",
@@ -3996,7 +3996,7 @@
    "image": "images/1c45df6826007f2c0733edbcc4461bb0.jpg",
    "mini": "images/min/1c45df6826007f2c0733edbcc4461bb0.jpg",
    "lien": "https://fb.me/2cQRb3D2ZR8bgoF",
-   "carte": "c29"
+   "carte": "c44"
   },
   {
    "id": "120250410747220518",
@@ -4042,7 +4042,7 @@
    "image": "images/586291720-25355060584110966-1442969064611968834-n.jpg",
    "mini": "images/min/586291720-25355060584110966-1442969064611968834-n.jpg",
    "lien": "https://fb.me/2Yu5W2iRfdC2J0R",
-   "carte": "c27"
+   "carte": "c46"
   },
   {
    "id": "120250410751660518",
@@ -4056,7 +4056,7 @@
    "image": "images/567245749-25520482830871000-4897464739811848855-n.jpg",
    "mini": "images/min/567245749-25520482830871000-4897464739811848855-n.jpg",
    "lien": "https://fb.me/21oQJUALtukYjBN",
-   "carte": "c42"
+   "carte": "c50"
   },
   {
    "id": "120250410754710518",
@@ -4072,7 +4072,7 @@
    "lien": "https://fb.me/2r5HedpzOgFcbVE",
    "duree": 10,
    "video": "videos/1649154613452068.mp4",
-   "carte": "c54"
+   "carte": "c41"
   },
   {
    "id": "120249615819070518",
@@ -4184,7 +4184,7 @@
    "image": "images/b279d7f06990916dadc1379a28749c6d.jpg",
    "mini": "images/min/b279d7f06990916dadc1379a28749c6d.jpg",
    "lien": "https://fb.me/23RcCKBVGsr2kMO",
-   "carte": "c43"
+   "carte": "c42"
   },
   {
    "id": "120249016533240518",
@@ -4284,7 +4284,7 @@
    "lien": "https://fb.me/2BZ7JALGkdLKv0Z",
    "duree": 10,
    "video": "videos/1734508424234473.mp4",
-   "carte": "c54"
+   "carte": "c41"
   },
   {
    "id": "120247601884860518",
@@ -4300,7 +4300,7 @@
    "lien": "https://fb.me/24bUgd3F8eSOUNe",
    "duree": 12,
    "video": "videos/1310473410703161.mp4",
-   "carte": "c52"
+   "carte": "c37"
   },
   {
    "id": "120247602436600518",
@@ -4542,7 +4542,7 @@
    "image": "images/586291720-25355060584110966-1442969064611968834-n.jpg",
    "mini": "images/min/586291720-25355060584110966-1442969064611968834-n.jpg",
    "lien": "https://fb.me/1X3AN3JR4XUT0LC",
-   "carte": "c27"
+   "carte": "c46"
   },
   {
    "id": "120241028524210518",
@@ -4556,7 +4556,7 @@
    "image": "images/567245749-25520482830871000-4897464739811848855-n.jpg",
    "mini": "images/min/567245749-25520482830871000-4897464739811848855-n.jpg",
    "lien": "https://fb.me/z1V4pO5SXXekcvw",
-   "carte": "c42"
+   "carte": "c50"
   },
   {
    "id": "120241028536480518",
@@ -4570,7 +4570,7 @@
    "image": "images/566852321-25033854169556694-7405584980491363944-n.jpg",
    "mini": "images/min/566852321-25033854169556694-7405584980491363944-n.jpg",
    "lien": "https://fb.me/1WpAxgEQpJjHpg4",
-   "carte": "c36"
+   "carte": "c43"
   },
   {
    "id": "120241028548110518",
@@ -4584,7 +4584,7 @@
    "image": "images/cf415f56439f20f95f32b92ba29ac1b8.jpg",
    "mini": "images/min/cf415f56439f20f95f32b92ba29ac1b8.jpg",
    "lien": "https://fb.me/1WkXxVkXzwsWXNk",
-   "carte": "c47"
+   "carte": "c39"
   },
   {
    "id": "120241028685790518",
@@ -4598,7 +4598,7 @@
    "image": "images/1c45df6826007f2c0733edbcc4461bb0.jpg",
    "mini": "images/min/1c45df6826007f2c0733edbcc4461bb0.jpg",
    "lien": "https://fb.me/2Alp4Ej88Zrz0sq",
-   "carte": "c29"
+   "carte": "c44"
   },
   {
    "id": "120240452564500518",
@@ -4768,7 +4768,7 @@
    "image": "images/2671dd84cb60ebb539285b44eeb1a594.jpg",
    "mini": "images/min/2671dd84cb60ebb539285b44eeb1a594.jpg",
    "lien": "https://fb.me/1RR06u0G7XwidzH",
-   "carte": "c58"
+   "carte": "c36"
   },
   {
    "id": "120223934714390518",
@@ -4782,7 +4782,7 @@
    "image": "images/1b7cc137cb5c602abdc8c2f21db470db.jpg",
    "mini": "images/min/1b7cc137cb5c602abdc8c2f21db470db.jpg",
    "lien": "https://fb.me/2j6mCgbTOakRZpl",
-   "carte": "c57"
+   "carte": "c35"
   },
   {
    "id": "120250862997050518",
@@ -4795,7 +4795,7 @@
    "depuis": "2026-10-06",
    "image": "images/517780849-10165691966958677-4207927414834188712-n.jpg",
    "mini": "images/min/517780849-10165691966958677-4207927414834188712-n.jpg",
-   "lien": "https://fb.me/1XTglGEHmfbD170",
+   "lien": "https://fb.me/24pF27XpZg2RKKh",
    "carte": "c60"
   },
   {
@@ -4809,7 +4809,7 @@
    "depuis": "2026-10-06",
    "image": "images/13a104288c97eaff899515c7cd17df8c.jpg",
    "mini": "images/min/13a104288c97eaff899515c7cd17df8c.jpg",
-   "lien": "https://fb.me/qzirkJqhbld1VEc",
+   "lien": "https://fb.me/2545i3ymfSmx6eW",
    "carte": "c62"
   },
   {
@@ -4823,7 +4823,7 @@
    "depuis": "2026-10-06",
    "image": "images/516796131-10165692023433677-7906306088479243134-n.jpg",
    "mini": "images/min/516796131-10165692023433677-7906306088479243134-n.jpg",
-   "lien": "https://fb.me/1XTeYN6s5EGY6Lz",
+   "lien": "https://fb.me/29fg8booZN2dj9v",
    "carte": "c63"
   },
   {
@@ -4837,7 +4837,7 @@
    "depuis": "2026-10-06",
    "image": "images/560899846-24121864324157903-748970543772782941-n.jpg",
    "mini": "images/min/560899846-24121864324157903-748970543772782941-n.jpg",
-   "lien": "https://fb.me/253GSc0ChQ9wsiA",
+   "lien": "https://fb.me/2nQuVW07ripvTgs",
    "carte": "c64"
   },
   {
