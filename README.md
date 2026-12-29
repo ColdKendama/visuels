@@ -373,7 +373,9 @@ ensemble est fini : ils sont écartés. Un boost sans date de fin ne compte
 que s'il a diffusé dans les 3 derniers jours.
 
 Vidéos : Meta copie chaque vidéo côté Page, et la connexion n'a pas de jeton
-de Page pour RECESS (`source` refusé, erreur #10). La page joue donc
+de Page pour RECESS (`source` refusé, erreur #10). Quand la vidéo de
+l'annonce est elle-même dans la médiathèque (téléversée par
+`meta_ads_upload_media`), la page la joue telle quelle. Sinon elle joue
 l'original de la médiathèque, retrouvé par son nom
 (`recess_sessions_<séance>_4x5`, sinon le concept du nom de l'annonce ; les
 exceptions sont dans `ALIAS` du script). Une vidéo sans original montre son

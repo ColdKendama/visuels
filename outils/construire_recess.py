@@ -198,7 +198,11 @@ def visuel(a, images, originaux, sources, creatifs, manques):
     af = c.get("asset_feed_spec") or {}
     donnees = (c.get("object_story_spec") or {}).get("video_data") or {}
     if af.get("videos") or donnees.get("video_id"):
-        v = original(a, originaux)
+        # La vidéo de l'annonce elle-même, quand elle est dans la médiathèque (téléversée par
+        # meta_ads_upload_media, sans copie côté Page) ; sinon l'original retrouvé par son nom.
+        siennes = {str(x.get("video_id")) for x in af.get("videos") or []} | {str(donnees.get("video_id") or "")}
+        directes = [o for o in originaux if str(o["video_id"]) in siennes]
+        v = min(directes, key=lambda o: "4x5" not in (o["name"] or "").lower()) if directes else original(a, originaux)
         if v:
             vid = str(v["video_id"])
             if (VIDEOS / f"{vid}.mp4").exists() or vid in sources:
